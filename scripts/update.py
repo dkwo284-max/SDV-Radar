@@ -41,8 +41,8 @@ def main(argv: list[str] | None = None) -> int:
     lc = cfg["llm"]
     # 공용 예산(My Hub budget.json): 내 보장량 + 공유 예비분 중 오늘 남은 몫. 못 읽으면 내 보장량만 (scripts/budget.py)
     used = usage.used_today(OUT, ai_day)
-    left, binfo = budget.allowance("robotics-radar", used, int(lc.get("guaranteed", 3)), ai_day)
-    log.info("%s", budget.describe("robotics-radar", left, binfo))
+    left, binfo = budget.allowance("sdv-radar", used, int(lc.get("guaranteed", 3)), ai_day)
+    log.info("%s", budget.describe("sdv-radar", left, binfo))
     requests = 0
 
     if not args.no_news:

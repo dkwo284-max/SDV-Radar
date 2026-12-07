@@ -30,7 +30,7 @@ def run_kind(default: str = "scheduled") -> str:
     return default if os.environ.get("AI_PROFILE", "").strip().lower() == "production" else "manual"
 
 
-def record(data_dir: Path, today: str, requests: int, cfg: dict, app: str = "robotics-radar", keep_days: int = 30, kind: str | None = None) -> dict:
+def record(data_dir: Path, today: str, requests: int, cfg: dict, app: str = "sdv-radar", keep_days: int = 30, kind: str | None = None) -> dict:
     """kind: scheduled(정기) · manual(수동) 등 — 종류별 요청 수를 by 에 따로 쌓는다 (My Hub 가 구분해 보여 준다)."""
     data = load(data_dir)
     days = data.get("days", {})

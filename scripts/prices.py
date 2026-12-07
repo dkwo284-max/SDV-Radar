@@ -98,7 +98,7 @@ def _fetch(client: httpx.Client, sym: str, have: dict) -> tuple[dict, str | None
 
 def update_prices(cfg: dict, old: dict, client: httpx.Client | None = None, today: str | None = None) -> dict:
     own = client is None
-    client = client or httpx.Client(timeout=20, follow_redirects=True, headers={"User-Agent": "Mozilla/5.0 (compatible; RoboticsRadar/1.0)"})
+    client = client or httpx.Client(timeout=20, follow_redirects=True, headers={"User-Agent": "Mozilla/5.0 (compatible; SDVRadar/1.0)"})
     today = today or datetime.now(timezone.utc).date().isoformat()
     out = dict(old.get("quotes", {}))
     sups = dict(old.get("suppliers", {}))
