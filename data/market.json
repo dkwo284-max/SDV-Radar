@@ -1,0 +1,611 @@
+{
+ "_about": "SDV·자율주행 시장 큐레이션. stats 의 키 이름은 로봇 레이더와 같지만 뜻이 다름: h1_2026_units = 주요사 로보택시 운행 대수 합, china_share = 그중 중국 업체 비중, fy2026_units = 중국 로보택시 2026 말 전망, fy2026_revenue = ADAS 모듈·시스템 시장(2025), bom_2025 = ADAS 라이다 평균 단가(간접 계산). share_h1_2026 = 로보택시 운행 대수 점유율, scenarios = 글로벌 상용 로보택시 대수.",
+ "as_of": "2026-12-07",
+ "stats": [
+  {
+   "k": "h1_2026_units",
+   "label": "주요사 로보택시 운행 대수 합(2026 하반기)",
+   "v": 11000,
+   "kind": "estimate",
+   "note": "웨이모 약 4,000 + 포니 2,768 + 위라이드 2,300+ + 테슬라 약 1,000(주장) + 아폴로 고 1,000+(2025.5 마지막 공개). 기준일이 서로 달라 대략치. 골드만삭스는 2025년 전 세계 약 7,000대로 추산",
+   "src": "https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035"
+  },
+  {
+   "k": "china_share",
+   "label": "그중 중국 업체 비중",
+   "v": 0.55,
+   "kind": "estimate",
+   "note": "포니·위라이드·아폴로 고 합 ÷ 위 합계. 아폴로 고 최신 대수 미공개라 낮게 잡힘",
+   "src": "https://www.goldmansachs.com/insights/goldman-sachs-research/chinas-robotaxi-market"
+  },
+  {
+   "k": "fy2026_units",
+   "label": "중국 로보택시 2026 말 전망",
+   "v": 14000,
+   "kind": "reported",
+   "note": "골드만삭스: 2025년 5,000대 → 2026 말 1.4만 대, 2030년 50만 대",
+   "src": "https://www.goldmansachs.com/insights/goldman-sachs-research/chinas-robotaxi-market"
+  },
+  {
+   "k": "fy2026_revenue",
+   "label": "ADAS 모듈·시스템 시장(2025)",
+   "v": 34000,
+   "kind": "reported",
+   "note": "USD M, Yole. 2031년 $660억 — 성장이 센서 수에서 컴퓨트·소프트웨어로 이동",
+   "src": "https://www.yolegroup.com/product/report/automotive-adas-2026/"
+  },
+  {
+   "k": "bom_2025",
+   "label": "ADAS 라이다 평균 단가(간접)",
+   "v": 200,
+   "kind": "estimate",
+   "note": "헤사이 3분기 매출 RMB10.68억 ÷ 라이다 출하 73만 개 ≈ RMB1,460(약 $200). 로봇용·서비스 매출이 섞인 간접 계산",
+   "src": "https://www.sec.gov/Archives/edgar/data/0001861737/000110465926125142/tm2629463d1_ex99-1.htm"
+  }
+ ],
+ "share_h1_2026": [
+  {
+   "name": "Waymo",
+   "id": "waymo",
+   "v": 0.36
+  },
+  {
+   "name": "Pony.ai",
+   "id": "pony",
+   "v": 0.25
+  },
+  {
+   "name": "WeRide",
+   "id": "weride",
+   "v": 0.21
+  },
+  {
+   "name": "Tesla",
+   "id": "tesla",
+   "v": 0.09
+  },
+  {
+   "name": "Apollo Go",
+   "id": "baidu",
+   "v": 0.09
+  }
+ ],
+ "scenarios": {
+  "_note": "전 세계 상용 로보택시 대수(대)와 중국 외 비중. Base 는 골드만삭스(2030 약 100만 대, 그중 중국 50만 대), Bear 는 도시 인허가·사고로 확장이 절반 이하로 느린 경우, Bull 은 테슬라 고객 차량 참여·NVIDIA/Uber 28개 시장이 일정대로 가는 경우의 추정. McKinsey 는 2035년 100만~250만 대.",
+  "years": [
+   2026,
+   2027,
+   2028,
+   2029,
+   2030
+  ],
+  "bear": {
+   "label": "Bear",
+   "units": [
+    11000,
+    22000,
+    45000,
+    90000,
+    180000
+   ],
+   "ex_china": [
+    0.45,
+    0.42,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "why": "도시별 인허가 지연·사고로 확장 속도 절반 이하"
+  },
+  "base": {
+   "label": "Base",
+   "units": [
+    12000,
+    35000,
+    110000,
+    350000,
+    1000000
+   ],
+   "ex_china": [
+    0.45,
+    0.45,
+    0.47,
+    0.48,
+    0.5
+   ],
+   "why": "골드만삭스 2030 약 100만 대(중국 50만 대)"
+  },
+  "bull": {
+   "label": "Bull",
+   "units": [
+    14000,
+    60000,
+    250000,
+    700000,
+    1600000
+   ],
+   "ex_china": [
+    0.5,
+    0.55,
+    0.55,
+    0.55,
+    0.55
+   ],
+   "why": "테슬라 고객 차량·NVIDIA 풀스택 Uber 28개 시장 일정 이행"
+  }
+ },
+ "bom": {
+  "_note": "L2+ 도심 NOA(카메라 10개 안팎 + 라이다 1 + 레이더 5) 승용차 1대의 자율주행·SDV 관련 부품 원가 비중(합 100%). 공개된 단가 단서(헤사이 라이다 단가 간접 계산 약 $200, 고체 라이다 $200~500)와 업계 구성(컴퓨트 비중 확대, Yole)을 바탕으로 재구성한 추정치 — 출처 있는 공식 BOM 이 아님. 단가 = 대당 원가 × 비중 ÷ 수량.",
+  "unit_bom_2026": 1500,
+  "src": "https://www.yolegroup.com/product/report/automotive-adas-2026/",
+  "items": [
+   {
+    "id": "soc",
+    "name": "자율주행 SoC·중앙 컴퓨터",
+    "share": 0.3,
+    "qty": 1,
+    "decline": 0.1,
+    "barrier": "H",
+    "incumbents": [
+     "NVIDIA (US)",
+     "Mobileye (IL)",
+     "Horizon Robotics (CN)",
+     "Qualcomm (US)",
+     "Huawei (CN)"
+    ],
+    "kr": [],
+    "note": "원가 비중 최대. 국내에 양산 ADAS SoC 레퍼런스가 확인되지 않음 — 메모리·패키징·보드 등 주변 기회"
+   },
+   {
+    "id": "camera",
+    "name": "카메라 모듈",
+    "share": 0.12,
+    "qty": 10,
+    "decline": 0.06,
+    "barrier": "M",
+    "incumbents": [
+     "Sunny Optical (CN)",
+     "Sony 센서 (JP)",
+     "OmniVision (US/CN)"
+    ],
+    "kr": [
+     {
+      "name": "LG이노텍",
+      "status": "진출",
+      "note": "차량 카메라 모듈 공급사, 자율주행 데이터 플릿 운영 계획"
+     },
+     {
+      "name": "삼성전기",
+      "status": "진출",
+      "note": "전장용 카메라 모듈"
+     }
+    ],
+    "note": "카메라 전용 방식(테슬라·샤오펑) 확산 시 대당 수량 증가"
+   },
+   {
+    "id": "lidar",
+    "name": "라이다",
+    "share": 0.12,
+    "qty": 1,
+    "decline": 0.15,
+    "barrier": "H",
+    "incumbents": [
+     "Hesai (CN)",
+     "RoboSense (CN)",
+     "Seyond (CN)",
+     "Valeo (FR)"
+    ],
+    "kr": [
+     {
+      "name": "LG이노텍",
+      "status": "개발",
+      "note": "Aeva와 공동 개발 라이다 CES 2026 공개"
+     },
+     {
+      "name": "에스오에스랩",
+      "status": "후보",
+      "note": "NVIDIA 협력 논의 보도(코스닥)"
+     }
+    ],
+    "note": "헤사이 3분기 ADAS 라이다 64만 개 — 중국 업체가 물량·단가를 주도"
+   },
+   {
+    "id": "radar",
+    "name": "레이더(4D 이미징 포함)",
+    "share": 0.08,
+    "qty": 5,
+    "decline": 0.06,
+    "barrier": "M",
+    "incumbents": [
+     "Bosch (DE)",
+     "Continental (DE)",
+     "Aptiv (IE)"
+    ],
+    "kr": [
+     {
+      "name": "HL만도",
+      "status": "진출",
+      "note": "전방 레이더·카메라 ADAS 해외 공급 보도"
+     },
+     {
+      "name": "비트센싱",
+      "status": "후보",
+      "note": "4D 이미징 레이더 스타트업"
+     }
+    ],
+    "note": "카메라 전용 진영은 레이더를 빼는 추세 — 고객별로 갈림"
+   },
+   {
+    "id": "perception",
+    "name": "인지·주행 소프트웨어 라이선스",
+    "share": 0.1,
+    "qty": 1,
+    "decline": 0.08,
+    "barrier": "H",
+    "incumbents": [
+     "Mobileye (IL)",
+     "Momenta (CN)",
+     "Horizon HSD (CN)",
+     "Huawei ADS (CN)",
+     "Wayve (UK)"
+    ],
+    "kr": [
+     {
+      "name": "스트라드비젼",
+      "status": "레퍼런스",
+      "note": "누적 500만 대+ 양산 적용"
+     }
+    ],
+    "note": "E2E 모델 전환으로 데이터·컴퓨트 보유 업체 쏠림"
+   },
+   {
+    "id": "zonal",
+    "name": "존 제어기·차량 HPC",
+    "share": 0.08,
+    "qty": 2,
+    "decline": 0.07,
+    "barrier": "M",
+    "incumbents": [
+     "Bosch (DE)",
+     "Aptiv (IE)",
+     "Desay SV (CN)"
+    ],
+    "kr": [
+     {
+      "name": "현대모비스",
+      "status": "진출",
+      "note": "주행·주차 통합 제어기(2026 R&D 테크데이)"
+     },
+     {
+      "name": "LG전자 VS",
+      "status": "후보",
+      "note": "전장 사업"
+     }
+    ],
+    "note": "SDV 전환의 핵심 — 제어기 수를 줄이고 중앙 컴퓨터+존 구조로"
+   },
+   {
+    "id": "bywire",
+    "name": "전자식 제동·조향(바이와이어)",
+    "share": 0.1,
+    "qty": 2,
+    "decline": 0.04,
+    "barrier": "H",
+    "incumbents": [
+     "Bosch (DE)",
+     "ZF (DE)",
+     "Nexteer (US/CN)"
+    ],
+    "kr": [
+     {
+      "name": "HL만도",
+      "status": "진출",
+      "note": "전자식 제동·조향 시스템"
+     },
+     {
+      "name": "현대모비스",
+      "status": "진출",
+      "note": "제동·조향"
+     }
+    ],
+    "note": "무인(L4)에는 이중화(리던던시)가 필수 — 국내 강점 영역"
+   },
+   {
+    "id": "map",
+    "name": "정밀 지도·측위",
+    "share": 0.03,
+    "qty": 1,
+    "decline": 0.05,
+    "barrier": "M",
+    "incumbents": [
+     "HERE (NL)",
+     "Mobileye REM (IL)",
+     "Baidu 지도 (CN)"
+    ],
+    "kr": [
+     {
+      "name": "현대오토에버",
+      "status": "후보",
+      "note": "내비게이션·지도"
+     }
+    ],
+    "note": "지도 없는(map-less) 방식 확산으로 비중 축소 추세"
+   },
+   {
+    "id": "os",
+    "name": "차량 OS·미들웨어",
+    "share": 0.04,
+    "qty": 1,
+    "decline": 0.05,
+    "barrier": "M",
+    "incumbents": [
+     "QNX (CA)",
+     "Vector (DE)",
+     "Elektrobit (DE)",
+     "Huawei HarmonyOS (CN)"
+    ],
+    "kr": [
+     {
+      "name": "포티투닷(현대차)",
+      "status": "진출",
+      "note": "플레오스 OS — 그룹 내재화"
+     }
+    ],
+    "note": "완성차 내재화 경향 — 외부 판매 기회는 제한적"
+   },
+   {
+    "id": "tcu",
+    "name": "통신·OTA(TCU)",
+    "share": 0.03,
+    "qty": 1,
+    "decline": 0.05,
+    "barrier": "L",
+    "incumbents": [
+     "Continental (DE)",
+     "Harman (삼성 자회사)",
+     "Huawei (CN)"
+    ],
+    "kr": [
+     {
+      "name": "LG전자 VS",
+      "status": "진출",
+      "note": "텔레매틱스"
+     }
+    ],
+    "note": "OTA 로 기능을 파는 SDV 수익 모델의 통로"
+   }
+  ]
+ },
+ "policies": [
+  {
+   "date": "2025-12",
+   "country": "CN",
+   "title": "중국 첫 L3 시장 진입 승인(창안·BAIC 아크폭스)",
+   "note": "충칭 고속도로 정체 구간 50km/h, 베이징 지정 고속도로 80km/h 한정",
+   "src": "https://technode.com/2025/12/15/china-grants-market-access-to-its-first-batch-of-l3-autonomous-driving-vehicles/"
+  },
+  {
+   "date": "2026-04",
+   "country": "NL",
+   "title": "네덜란드 RDW, 테슬라 FSD 감독형 형식승인(유럽 첫)",
+   "note": "다른 EU 국가는 개별 인정. EU 전체 승인은 위원회 표결 필요",
+   "src": "https://www.rdw.nl/en/news/2026/explanation-of-the-type-approval-of-fsd-supervised"
+  },
+  {
+   "date": "2026-07",
+   "country": "US",
+   "title": "NHTSA, 상용 배치 면제 절차 간소화(잠정 최종 규칙) + Zoox 첫 상용 로보택시 면제",
+   "note": "면제 전 차량 제작 허용, AV STEP 제안 철회. 자율주행 FMVSS 첫 기준 개발 중",
+   "src": "https://natlawreview.com/article/nhtsa-takes-major-steps-establishing-autonomous-vehicle-framework"
+  },
+  {
+   "date": "2026-08",
+   "country": "CN",
+   "title": "중국 L3·L4 강제 표준 GB 44721-2026 발표",
+   "note": "통일 시험 시나리오 체계",
+   "src": "https://cnevpost.com/2026-08-04/china-sets-safety-baseline-l3-l4-autonomous-driving/"
+  },
+  {
+   "date": "2026-10",
+   "country": "CN",
+   "title": "중국 L3 2차 승인 작업 진행(업체 미공개)",
+   "note": "BYD·니오·FAW·SAIC 등이 승인 절차에 들어갔다는 보도",
+   "src": "https://cnevpost.com/2026-10-22/china-advances-2nd-batch-level-3-approvals/"
+  },
+  {
+   "date": "2026-01",
+   "country": "KR",
+   "title": "자율주행 실증도시 추진(광주 약 200대 → 2027년 5~6개 도시 약 3,000대)",
+   "note": "무인 자율차 B2B 성능인증제 2026 말 우선 운영 계획",
+   "src": "https://smartcity.go.kr/wp-content/uploads/2026/01/260122조간별첨-자율주행-실증도시-추진방안자율주행정책과.pdf"
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-02-02",
+   "ids": [
+    "waymo"
+   ],
+   "type": "funding",
+   "title": "웨이모 $160억 조달, 밸류 $1,260억",
+   "kind": "official",
+   "src": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round"
+  },
+  {
+   "date": "2026-02-24",
+   "ids": [
+    "wayve"
+   ],
+   "type": "funding",
+   "title": "웨이브 $12억 시리즈 D(밸류 $86억), Uber 마일스톤 투자 포함 최대 $15억",
+   "kind": "reported",
+   "src": "https://techcrunch.com/2026/02/24/self-driving-tech-startup-wayve-raises-1-2b-from-nvidia-uber-and-three-automakers"
+  },
+  {
+   "date": "2026-03-13",
+   "ids": [
+    "motional",
+    "hyundai"
+   ],
+   "type": "deploy",
+   "title": "모셔널, Uber 앱으로 라스베이거스 운행 시작(안전요원 탑승)",
+   "kind": "reported",
+   "src": "https://techcrunch.com/2026/03/13/motional-robotaxis-join-the-uber-app-in-vegas-two-years-after-major-reset/"
+  },
+  {
+   "date": "2026-04-10",
+   "ids": [
+    "tesla"
+   ],
+   "type": "policy",
+   "title": "테슬라 FSD 감독형, 네덜란드 형식승인",
+   "kind": "official",
+   "src": "https://www.rdw.nl/en/news/2026/explanation-of-the-type-approval-of-fsd-supervised"
+  },
+  {
+   "date": "2026-05-18",
+   "ids": [
+    "xpeng"
+   ],
+   "type": "production",
+   "title": "샤오펑, 광저우에서 로보택시 양산 1호차",
+   "kind": "reported",
+   "src": "https://electrek.co/2026/05/18/xpeng-robotaxi-mass-production-china-first/"
+  },
+  {
+   "date": "2026-07-08",
+   "ids": [
+    "momenta"
+   ],
+   "type": "ipo",
+   "title": "모멘타 홍콩 상장($7.5억 조달)",
+   "kind": "reported",
+   "src": "https://thenextweb.com/news/momenta-hong-kong-ipo-self-driving"
+  },
+  {
+   "date": "2026-08-10",
+   "ids": [
+    "zoox"
+   ],
+   "type": "deploy",
+   "title": "죽스, 라스베이거스 유료 운행 시작",
+   "kind": "reported",
+   "src": "https://lasvegassun.com/news/2026/aug/06/free-rides-no-more-zoox-robotaxi-service-to-begin/"
+  },
+  {
+   "date": "2026-09-01",
+   "ids": [
+    "waymo"
+   ],
+   "type": "deploy",
+   "title": "웨이모, 덴버·샌디에이고·탬파 유료 무인 운행(14개 도시)",
+   "kind": "reported",
+   "src": "https://startupfortune.com/waymo-now-runs-paid-robotaxis-in-14-cities-chasing-1-million-rides-a-week/"
+  },
+  {
+   "date": "2026-09-11",
+   "ids": [
+    "hyundai"
+   ],
+   "type": "product",
+   "title": "현대차, 아트리아 AI 테스트카 서울 도심 주행 공개·자율주행 로드맵",
+   "kind": "reported",
+   "src": "https://en.fnnews.com/news/202609111525570702"
+  },
+  {
+   "date": "2026-10-29",
+   "ids": [
+    "mobileye"
+   ],
+   "type": "supply",
+   "title": "모빌아이 3분기 EyeQ 950만 개, 아시아 완성차 2곳 신규 수주",
+   "kind": "official",
+   "src": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm"
+  },
+  {
+   "date": "2026-11-20",
+   "ids": [
+    "weride"
+   ],
+   "type": "deploy",
+   "title": "위라이드 3분기: 로보택시 2,300대+, 중동 약 600대",
+   "kind": "official",
+   "src": "https://finviz.com/news/425691/overseas-revenue-up-1715-yoy-contributing-nearly-half-of-total-revenue-record-high-quarterly-robotaxi-revenue-of-over-rmb100-million-third-quarter-2026-revenue-of-rmb3215-million-up-880-yoy-gross-margin-reached-430"
+  },
+  {
+   "date": "2026-12-03",
+   "ids": [
+    "tesla"
+   ],
+   "type": "deploy",
+   "title": "테슬라 로보택시 8개 도시, 다음은 라스베이거스·잭슨빌·피닉스",
+   "kind": "reported",
+   "src": "https://gettesla.com/articles/tesla-annual-meeting-2026-recap-hw3-fsd-transfers-robotaxi-cities-and-votes"
+  }
+ ],
+ "insights": [
+  {
+   "lens": "parts",
+   "title": "바이와이어(제동·조향)와 이중화는 국내 부품사가 이미 강한 자리",
+   "body": "무인(L4) 차량은 사람이 개입할 수 없어 제동·조향·전원을 이중화해야 한다. 이 영역은 보쉬·ZF와 함께 HL만도·현대모비스가 양산 이력을 가진 몇 안 되는 품목이다. 로보택시 대수가 늘수록 대당 부가가치가 큰 이 품목의 수요가 커진다.",
+   "action": "죽스(전용 차량 자체 생산)·모셔널·Uber 계열 차량 개조 업체에 이중화 제동·조향 레퍼런스 제안",
+   "evidence": [
+    "zoox",
+    "motional",
+    "waymo"
+   ],
+   "conf": "M"
+  },
+  {
+   "lens": "parts",
+   "title": "칩·인지 SW 는 미국·중국이 양분 — 국내 기회는 주변부",
+   "body": "중앙 컴퓨터(SoC)는 원가의 약 30%로 가장 크지만 NVIDIA·모빌아이·호라이즌·화웨이가 나눠 갖는다. 국내에서 양산 ADAS SoC 레퍼런스는 확인되지 않는다. 인지 SW 는 스트라드비젼이 500만 대 이상 이력을 가진 유일한 국내 사례다.",
+   "action": "SoC 정면 경쟁보다 보드·메모리·카메라 모듈·하네스 등 주변 부품과 SW 협력(스트라드비젼형)으로 접근",
+   "evidence": [
+    "nvidia",
+    "mobileye",
+    "horizon",
+    "stradvision"
+   ],
+   "conf": "M"
+  },
+  {
+   "lens": "parts",
+   "title": "카메라 전용 진영 확산은 카메라 모듈 수요를 키우고 라이다·레이더를 줄인다",
+   "body": "테슬라·샤오펑은 라이다 없이 카메라만으로 로보택시까지 간다. 반면 웨이모·바이두·포니는 라이다를 유지한다. 고객 진영에 따라 필요한 부품이 정반대라, 고객 포트폴리오를 양쪽에 걸쳐야 한다.",
+   "action": "카메라 모듈(LG이노텍·삼성전기)은 카메라 진영, 라이다·레이더는 다중 센서 진영으로 영업 대상을 나눔",
+   "evidence": [
+    "tesla",
+    "xpeng",
+    "waymo",
+    "pony"
+   ],
+   "conf": "H"
+  },
+  {
+   "lens": "invest",
+   "title": "상장 로보택시주의 밸류 차이는 '운행 대수'보다 '유료 운행 건수'로 갈린다",
+   "body": "웨이모는 약 4,000대로 주 50만 건, 포니·위라이드는 2,000대 이상이지만 운행 건수 공개가 적다. 바이두는 3분기부터 운행 건수 공개를 중단했다. 대수보다 대당 운행 건수(가동률)가 수익성의 핵심 지표다.",
+   "action": "투자 판단 시 대당 주간 운행 건수와 운행 건수 공개 여부를 먼저 확인",
+   "evidence": [
+    "waymo",
+    "pony",
+    "weride",
+    "baidu"
+   ],
+   "conf": "M"
+  },
+  {
+   "lens": "invest",
+   "title": "중국 로보택시는 해외(중동)에서 돈을 번다",
+   "body": "위라이드 로보택시 매출의 90% 이상이 해외이고, 중동 차량이 한 분기에 50% 늘었다. 아폴로 고도 아부다비·두바이에서 무인 상용 운행을 시작했다. 미국 시장이 막힌 중국 업체에 중동·유럽이 성장 통로다.",
+   "action": "중동 로보택시 차량(현지 조립·정비) 관련 협력 기회 탐색",
+   "evidence": [
+    "weride",
+    "baidu",
+    "pony"
+   ],
+   "conf": "H"
+  }
+ ]
+}

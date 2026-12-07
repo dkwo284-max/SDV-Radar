@@ -1,0 +1,86 @@
+{
+ "_about": "논문 신호 설정(사람이 관리). arXiv API(키 불필요, 설명 메타데이터 CC0, 요청 3초에 1회)로 로봇(cs.RO)·컴퓨터 비전(cs.CV) 논문 중 기술 층 키워드가 초록에 나오는 논문 수를 센다. 최근 12개월 vs 직전 12개월. 논문은 보통 특허 출원보다 앞서는 선행 신호지만 학계 활동일 뿐 산업 동향과 다를 수 있다. 바이 와이어·전장 아키텍처는 논문 초록에 거의 나오지 않아 특허 조회 허브로 본다. q 는 arXiv API 검색식, link 는 사람이 눌러 볼 arXiv 검색어, parts 는 BOM 품목 id.",
+ "base": "(cat:cs.RO OR cat:cs.CV)",
+ "ttl_days": 6,
+ "pause_seconds": 3.5,
+ "layers": [
+  {
+   "id": "ad",
+   "label": "자율주행(전체)",
+   "q": "(abs:\"autonomous driving\" OR abs:\"self-driving\" OR abs:\"autonomous vehicle\" OR abs:\"autonomous vehicles\")",
+   "link": "\"autonomous driving\"",
+   "parts": [],
+   "note": "초록에 자율주행이 나오는 논문 — 기준선"
+  },
+  {
+   "id": "e2e",
+   "label": "엔드투엔드 주행",
+   "q": "abs:\"end-to-end\" AND (abs:\"autonomous driving\" OR abs:\"self-driving\" OR abs:\"autonomous vehicle\" OR abs:\"autonomous vehicles\")",
+   "link": "\"end-to-end\" \"autonomous driving\"",
+   "parts": [
+    "perception",
+    "soc"
+   ],
+   "note": "인식·판단·제어를 한 모델로 학습하는 흐름 — 테슬라·웨이브 방식"
+  },
+  {
+   "id": "worldmodel",
+   "label": "월드 모델·생성 시뮬레이션",
+   "q": "abs:\"world model\" AND (abs:\"autonomous driving\" OR abs:\"self-driving\" OR abs:\"autonomous vehicle\" OR abs:\"autonomous vehicles\")",
+   "link": "\"world model\" driving",
+   "parts": [
+    "perception"
+   ],
+   "note": "주행 장면을 생성·예측하는 모델 — 시뮬레이션 학습 데이터의 신호"
+  },
+  {
+   "id": "vla",
+   "label": "VLA·언어 모델 주행",
+   "q": "(abs:\"vision-language\" OR abs:VLA OR abs:\"large language model\") AND (abs:\"autonomous driving\" OR abs:\"self-driving\" OR abs:\"autonomous vehicle\" OR abs:\"autonomous vehicles\")",
+   "link": "VLA \"autonomous driving\"",
+   "parts": [
+    "perception",
+    "soc"
+   ],
+   "note": "언어 모델로 판단을 설명·보강하는 흐름(리 오토·샤오펑 VLA)"
+  },
+  {
+   "id": "bev",
+   "label": "BEV·점유 인식",
+   "q": "(abs:BEV OR abs:\"bird's-eye\" OR abs:occupancy) AND (abs:\"autonomous driving\" OR abs:\"self-driving\" OR abs:\"autonomous vehicle\" OR abs:\"autonomous vehicles\")",
+   "link": "BEV occupancy driving",
+   "parts": [
+    "camera",
+    "perception"
+   ],
+   "note": "카메라 영상을 위에서 본 지도로 바꾸는 인식 — 카메라 전용 방식의 핵심"
+  },
+  {
+   "id": "lidar",
+   "label": "라이다 인식",
+   "q": "(abs:lidar OR abs:LiDAR) AND (abs:\"autonomous driving\" OR abs:\"self-driving\" OR abs:\"autonomous vehicle\" OR abs:\"autonomous vehicles\")",
+   "link": "lidar autonomous driving",
+   "parts": [
+    "lidar"
+   ],
+   "note": "라이다 점군 인식"
+  },
+  {
+   "id": "radar",
+   "label": "레이더 인식",
+   "q": "abs:radar AND (abs:\"autonomous driving\" OR abs:\"self-driving\" OR abs:\"autonomous vehicle\" OR abs:\"autonomous vehicles\")",
+   "link": "radar autonomous driving",
+   "parts": [
+    "radar"
+   ],
+   "note": "4D 이미징 레이더 등 — 표본이 작음"
+  }
+ ],
+ "total": {
+  "id": "total",
+  "label": "로봇·비전 논문 전체(cs.RO+cs.CV)",
+  "q": ""
+ },
+ "min_sample": 30,
+ "months": 24
+}

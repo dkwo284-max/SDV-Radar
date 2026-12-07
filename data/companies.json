@@ -1,0 +1,1676 @@
+{
+ "_about": "SDV·자율주행 큐레이션 기준값. 모든 수치는 {v, as_of, kind, src}: kind = official(회사 공식) / reported(언론·리서치 보도) / estimate(추정). 금액 USD 백만(M). 환산 1 USD = 7.1 CNY = 1,400 KRW. 로봇 레이더와 같은 칸을 다른 뜻으로 씀: cum_units = 자율주행 운행 차량 수(로보택시·무인 트럭), target_2026 = 2026 말 목표 대수, capacity = 주간 유료 운행 건수, price = 소비자 자율주행 옵션 가격(USD). group: body = 차량을 만들거나 운영하는 고객사(부품 구매), brain = 자율주행 칩·소프트웨어. scores 는 [점수, 근거] — tech·scale 0~30, capital·execution 0~20, open·geo 0~25.",
+ "as_of": "2026-12-07",
+ "companies": [
+  {
+   "id": "waymo",
+   "name": "Waymo",
+   "name_ko": "웨이모",
+   "country": "US",
+   "group": "body",
+   "segment": [
+    "robotaxi"
+   ],
+   "one_liner": "유료 무인 운행 규모 1위. 14개 도시 주 50만 건+ — 다른 회사의 비교 기준",
+   "listing": {
+    "stage": 5,
+    "label": "상장사 자회사",
+    "ticker": "GOOGL",
+    "note": "알파벳 자회사"
+   },
+   "products": [],
+   "production": [],
+   "funding": [
+    {
+     "date": "2026-02-02",
+     "round": "투자 라운드",
+     "amount": 16000,
+     "lead": "Dragoneer·DST·Sequoia(알파벳 다수 참여)",
+     "src": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round"
+    }
+   ],
+   "customers": [
+    "일반 승객(자체 앱)",
+    "Uber(일부 도시)"
+   ],
+   "partners": [
+    "Hyundai(아이오닉 5)",
+    "Zeekr",
+    "Magna(조립)",
+    "Uber"
+   ],
+   "sourcing": {
+    "mode": "차량 외부 조달 + 센서·컴퓨터 자체 설계",
+    "suppliers": [
+     "현대차(아이오닉 5)",
+     "Zeekr",
+     "Magna(조립)"
+    ],
+    "note": "센서·컴퓨터 자체 설계라 부품사 진입은 차량·하네스·전원·조립 쪽이 현실적"
+   },
+   "scores": {
+    "tech": [
+     28,
+     "라이다·레이더·카메라 융합 + 자체 스택, 6세대 드라이버"
+    ],
+    "scale": [
+     27,
+     "약 4,000대, 주 50만 건+ 유료 운행(회사 발표)"
+    ],
+    "capital": [
+     20,
+     "2026.2 $160억 조달, 밸류 $1,260억"
+    ],
+    "execution": [
+     16,
+     "연내 주 100만 건 목표는 미달 가능성이 보도됨"
+    ],
+    "open": [
+     12,
+     "차량은 완성차(재규어·현대·지커)에서 받고 센서·컴퓨터는 자체 설계"
+    ],
+    "geo": [
+     17,
+     "미국 사업. 중국 지커 차량 의존은 관세·규제 변수"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-09",
+     "type": "deploy",
+     "title": "덴버·샌디에이고·탬파 유료 무인 운행 개시",
+     "status": "done"
+    },
+    {
+     "when": "2026-Q4",
+     "type": "deploy",
+     "title": "주 100만 건 유료 운행 목표",
+     "status": "planned"
+    },
+    {
+     "when": "2026",
+     "type": "deploy",
+     "title": "런던·도쿄 진출 추진",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "주 100만 건 목표 미달",
+    "도시별 규제·사고 이슈",
+    "차량 원가"
+   ],
+   "src": "https://startupfortune.com/waymo-now-runs-paid-robotaxis-in-14-cities-chasing-1-million-rides-a-week/",
+   "valuation": {
+    "v": 126000,
+    "as_of": "2026-02",
+    "kind": "official",
+    "note": "포스트머니 $1,260억",
+    "src": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round"
+   },
+   "cum_units": {
+    "v": 4000,
+    "as_of": "2026-09",
+    "kind": "reported",
+    "note": "약 4,000대(트래커 집계, 회사 미확인)",
+    "src": "https://thechargeport.com/robotaxi-tracker"
+   },
+   "target_2026": {
+    "v": null,
+    "as_of": "2026-11",
+    "kind": "reported",
+    "note": "연말 차량 목표는 회사가 확인하지 않음",
+    "src": "https://thechargeport.com/robotaxi-tracker"
+   },
+   "capacity": {
+    "v": 500000,
+    "as_of": "2026-11",
+    "kind": "reported",
+    "note": "주간 유료 운행 50만 건+ (14개 도시). 연말 100만 건 목표",
+    "src": "https://startupfortune.com/waymo-now-runs-paid-robotaxis-in-14-cities-chasing-1-million-rides-a-week/"
+   }
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla Robotaxi / FSD",
+   "name_ko": "테슬라 로보택시·FSD",
+   "country": "US",
+   "group": "body",
+   "segment": [
+    "robotaxi",
+    "adas"
+   ],
+   "one_liner": "카메라만 쓰는 E2E 스택. 8개 도시 로보택시 + 소비자 FSD(감독형) 170만 구독 보도",
+   "listing": {
+    "stage": 5,
+    "label": "상장사 사업부",
+    "ticker": "TSLA"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [
+    "일반 승객(로보택시 앱)",
+    "FSD 구독자"
+   ],
+   "partners": [],
+   "sourcing": {
+    "mode": "전면 내재화",
+    "suppliers": [],
+    "note": "자체 AI5 칩·카메라 전용. 부품사 기회는 카메라 모듈·하네스·차체 등 범용 부품"
+   },
+   "scores": {
+    "tech": [
+     25,
+     "카메라 전용 E2E 신경망, FSD v15"
+    ],
+    "scale": [
+     22,
+     "8개 도시 로보택시, 자율 주행 1,000만 마일(회사 발표)"
+    ],
+    "capital": [
+     20,
+     "상장 모회사 현금 창출력"
+    ],
+    "execution": [
+     9,
+     "무감독 일정 반복 연기 — 소비자 무감독은 2027 2분기로"
+    ],
+    "open": [
+     8,
+     "센서·컴퓨터·소프트웨어 내재화. 외부 부품은 테슬라 인증 필요"
+    ],
+    "geo": [
+     17,
+     "미국 생산. 중국·유럽 규제 승인은 단계적"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-12",
+     "type": "deploy",
+     "title": "로보택시 8개 도시 운행",
+     "status": "done"
+    },
+    {
+     "when": "2027-Q2",
+     "type": "deploy",
+     "title": "고객 소유 차량의 로보택시 참여(서비스 구역 안)",
+     "status": "planned"
+    },
+    {
+     "when": "2026-04",
+     "type": "product",
+     "title": "네덜란드 RDW, FSD 감독형 승인(유럽 첫)",
+     "status": "done"
+    }
+   ],
+   "risks": [
+    "무감독 일정 신뢰도",
+    "카메라 전용 방식의 안전 규제",
+    "HW3 고객 보상"
+   ],
+   "src": "https://gettesla.com/articles/tesla-annual-meeting-2026-recap-hw3-fsd-transfers-robotaxi-cities-and-votes",
+   "cum_units": {
+    "v": 1000,
+    "as_of": "2026-12",
+    "kind": "reported",
+    "note": "회사 주장: 텍사스에 사이버캡 1,000대+. 다른 보도는 수백 대로 엇갈림",
+    "src": "https://gettesla.com/articles/tesla-annual-meeting-2026-recap-hw3-fsd-transfers-robotaxi-cities-and-votes"
+   },
+   "target_2026": {
+    "v": null,
+    "as_of": "2026-12",
+    "kind": "reported",
+    "note": "다음 도시: 라스베이거스·잭슨빌·피닉스",
+    "src": "https://gettesla.com/articles/tesla-annual-meeting-2026-recap-hw3-fsd-transfers-robotaxi-cities-and-votes"
+   },
+   "capacity": {
+    "v": null,
+    "as_of": "2026-12",
+    "kind": "reported",
+    "note": "주간 운행 건수 미공개. 누적 자율 주행 1,000만 마일(트래커 집계)",
+    "src": "https://shattered.io/tesla-fsd-hw3-claim-refunds-china-assisted-driving-robotaxi-10-million-miles-dec-7/"
+   },
+   "price": {
+    "v": 99,
+    "as_of": "2026-12",
+    "kind": "reported",
+    "note": "미국 FSD(감독형) 월 $99. 중국은 일시불 ¥64,000 보도",
+    "src": "https://carnewschina.com/2026/05/21/tesla-officially-confirms-fsd-supervised-support-for-china/"
+   }
+  },
+  {
+   "id": "baidu",
+   "name": "Baidu Apollo Go",
+   "name_ko": "바이두 아폴로 고",
+   "country": "CN",
+   "group": "body",
+   "segment": [
+    "robotaxi"
+   ],
+   "one_liner": "중국 최대 로보택시. 누적 2,000만 건, 중동·유럽 진출",
+   "listing": {
+    "stage": 5,
+    "label": "상장사 사업부",
+    "ticker": "BIDU"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [
+    "일반 승객",
+    "두바이 택시(DTC)",
+    "Lyft(유럽)"
+   ],
+   "partners": [
+    "Lyft",
+    "Uber",
+    "AutoGo(아부다비)"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     25,
+     "자체 L4 스택 + 저가 RT6 차량"
+    ],
+    "scale": [
+     24,
+     "누적 2,000만 건(2026.2), 주 30만 건+(2025 4분기)"
+    ],
+    "capital": [
+     18,
+     "상장 모회사"
+    ],
+    "execution": [
+     14,
+     "운행 건수 공개를 3분기에 중단"
+    ],
+    "open": [
+     6,
+     "자체 차량(RT6)과 중국 공급망"
+    ],
+    "geo": [
+     5,
+     "중국 기업 — 한국 부품 진입 여지 작음"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-01",
+     "type": "deploy",
+     "title": "아부다비 무인 상용 운행",
+     "status": "done"
+    },
+    {
+     "when": "2026",
+     "type": "deploy",
+     "title": "Lyft와 독일·영국 진출",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "해외 규제",
+    "운행 지표 비공개 전환"
+   ],
+   "src": "https://cleantechnica.com/2026/02/27/apollo-go-reaches-20-million-trips-190-million-fully-driverless-kilometers/",
+   "cum_units": {
+    "v": 1000,
+    "as_of": "2025-05",
+    "kind": "reported",
+    "note": "1,000대+ (2025.5 마지막 공개, 이후 갱신 없음)",
+    "src": "https://news.metal.com/newscontent/103338877/baidus-apollo-go-surpasses-11-million-rides-expands-global-fleet-to-over-1000-driverless-vehicles"
+   },
+   "capacity": {
+    "v": 300000,
+    "as_of": "2025-12",
+    "kind": "reported",
+    "note": "2025년 4분기 주간 최고 30만 건+. 2026년 3분기부터 건수 미공개",
+    "src": "https://cleantechnica.com/2026/02/27/apollo-go-reaches-20-million-trips-190-million-fully-driverless-kilometers/"
+   }
+  },
+  {
+   "id": "pony",
+   "name": "Pony.ai",
+   "name_ko": "포니에이아이",
+   "country": "CN",
+   "group": "body",
+   "segment": [
+    "robotaxi",
+    "truck"
+   ],
+   "one_liner": "공시 기준 로보택시 2,768대. 연말 20개 도시 3,500대 목표",
+   "listing": {
+    "stage": 4,
+    "label": "나스닥·홍콩 상장",
+    "ticker": "PONY"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     23,
+     "7세대 시스템, 자체 스택"
+    ],
+    "scale": [
+     22,
+     "2,768대(2026.9.30)"
+    ],
+    "capital": [
+     14,
+     "상장 후 조달, 적자 지속"
+    ],
+    "execution": [
+     16,
+     "연말 목표 '순항' 발표"
+    ],
+    "open": [
+     10,
+     "토요타·BAIC·GAC 차량 기반"
+    ],
+    "geo": [
+     6,
+     "중국 기업, 해외(중동·유럽·한국) 확장"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-Q4",
+     "type": "deploy",
+     "title": "3,500대·20개 도시",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "적자",
+    "해외 규제"
+   ],
+   "src": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total",
+   "cum_units": {
+    "v": 2768,
+    "as_of": "2026-09-30",
+    "kind": "official",
+    "note": "로보택시 차량 수",
+    "src": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
+   },
+   "target_2026": {
+    "v": 3500,
+    "as_of": "2026-12",
+    "kind": "official",
+    "note": "연말 3,500대·20개 도시",
+    "src": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
+   },
+   "revenue": {
+    "v": 44.6,
+    "as_of": "2026-09",
+    "kind": "official",
+    "note": "분기 매출 $44.6M(+75%), 로보택시 매출 +165%",
+    "src": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
+   }
+  },
+  {
+   "id": "weride",
+   "name": "WeRide",
+   "name_ko": "위라이드",
+   "country": "CN",
+   "group": "body",
+   "segment": [
+    "robotaxi",
+    "shuttle"
+   ],
+   "one_liner": "Uber의 미국 밖 최대 무인 파트너. 로보택시 2,300대+, 중동 600대",
+   "listing": {
+    "stage": 4,
+    "label": "나스닥 상장",
+    "ticker": "WRD"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [
+    "Uber(아부다비·두바이)"
+   ],
+   "partners": [
+    "Uber"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     22,
+     "로보택시·로보버스·청소차 다제품"
+    ],
+    "scale": [
+     20,
+     "L4 차량 4,100대(로보택시 2,300+)"
+    ],
+    "capital": [
+     13,
+     "상장사, 조정 손실 지속"
+    ],
+    "execution": [
+     15,
+     "중동 확장 계획 이행 중"
+    ],
+    "open": [
+     11,
+     "GAC·Geely 차량 기반"
+    ],
+    "geo": [
+     8,
+     "중동 사업 비중 확대"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-Q4",
+     "type": "deploy",
+     "title": "아부다비·두바이 핵심 도심 전체 커버",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "해외 인허가 시점"
+   ],
+   "src": "https://finviz.com/news/425691/overseas-revenue-up-1715-yoy-contributing-nearly-half-of-total-revenue-record-high-quarterly-robotaxi-revenue-of-over-rmb100-million-third-quarter-2026-revenue-of-rmb3215-million-up-880-yoy-gross-margin-reached-430",
+   "cum_units": {
+    "v": 2300,
+    "as_of": "2026-10-31",
+    "kind": "official",
+    "note": "로보택시 2,300대+ (전체 L4 약 4,100대)",
+    "src": "https://finviz.com/news/425691/overseas-revenue-up-1715-yoy-contributing-nearly-half-of-total-revenue-record-high-quarterly-robotaxi-revenue-of-over-rmb100-million-third-quarter-2026-revenue-of-rmb3215-million-up-880-yoy-gross-margin-reached-430"
+   },
+   "revenue": {
+    "v": 45.3,
+    "as_of": "2026-09",
+    "kind": "official",
+    "note": "분기 매출 RMB321.5M(약 $45M), 해외 비중 46%",
+    "src": "https://finviz.com/news/425691/overseas-revenue-up-1715-yoy-contributing-nearly-half-of-total-revenue-record-high-quarterly-robotaxi-revenue-of-over-rmb100-million-third-quarter-2026-revenue-of-rmb3215-million-up-880-yoy-gross-margin-reached-430"
+   }
+  },
+  {
+   "id": "zoox",
+   "name": "Zoox",
+   "name_ko": "죽스",
+   "country": "US",
+   "group": "body",
+   "segment": [
+    "robotaxi"
+   ],
+   "one_liner": "운전대 없는 전용 차량. 미국 첫 상용 면제(연 2,500대)로 라스베이거스 유료화",
+   "listing": {
+    "stage": 5,
+    "label": "상장사 자회사",
+    "ticker": "AMZN",
+    "note": "아마존 자회사"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [
+    "Uber"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     22,
+     "전용 차체(양방향)·자체 스택"
+    ],
+    "scale": [
+     10,
+     "라스베이거스 유료, 대수 미공개"
+    ],
+    "capital": [
+     20,
+     "아마존"
+    ],
+    "execution": [
+     12,
+     "캘리포니아 유료는 CPUC 허가 대기"
+    ],
+    "open": [
+     14,
+     "전용 차량 자체 생산 — 부품 조달 수요 있음"
+    ],
+    "geo": [
+     18,
+     "미국"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-08",
+     "type": "deploy",
+     "title": "라스베이거스 유료 운행",
+     "status": "done"
+    },
+    {
+     "when": "2027",
+     "type": "deploy",
+     "title": "Uber와 LA 출시",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "추가 도시 인허가",
+    "전용 차량 원가"
+   ],
+   "src": "https://lasvegassun.com/news/2026/aug/06/free-rides-no-more-zoox-robotaxi-service-to-begin/",
+   "capacity": {
+    "v": null,
+    "as_of": "2026-08",
+    "kind": "reported",
+    "note": "NHTSA 면제: 연 2,500대까지 2년",
+    "src": "https://natlawreview.com/article/nhtsa-takes-major-steps-establishing-autonomous-vehicle-framework"
+   }
+  },
+  {
+   "id": "motional",
+   "name": "Motional",
+   "name_ko": "모셔널",
+   "country": "US",
+   "group": "body",
+   "segment": [
+    "robotaxi"
+   ],
+   "one_liner": "현대차그룹 자회사. 2026.3 Uber 라스베이거스(안전요원 탑승), 연말 무인 전환 목표",
+   "listing": {
+    "stage": 5,
+    "label": "상장사 자회사",
+    "ticker": "005380.KS",
+    "note": "현대차그룹 자회사"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [
+    "Uber",
+    "Hyundai"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     17,
+     "아이오닉 5 기반, 재정비 후 재출발"
+    ],
+    "scale": [
+     6,
+     "라스베이거스 소규모"
+    ],
+    "capital": [
+     16,
+     "현대차그룹 지원"
+    ],
+    "execution": [
+     9,
+     "2024 대규모 재정비, 무인 전환 미확인"
+    ],
+    "open": [
+     16,
+     "현대차 차량 — 그룹 부품사 연계"
+    ],
+    "geo": [
+     22,
+     "한국 계열"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-03",
+     "type": "deploy",
+     "title": "Uber 앱 라스베이거스 운행(안전요원)",
+     "status": "done"
+    },
+    {
+     "when": "2026-Q4",
+     "type": "deploy",
+     "title": "라스베이거스 완전 무인 전환",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "무인 전환 지연",
+    "그룹 투자 우선순위"
+   ],
+   "src": "https://techcrunch.com/2026/03/13/motional-robotaxis-join-the-uber-app-in-vegas-two-years-after-major-reset/",
+   "kr_watch": true,
+   "parent": "hyundai"
+  },
+  {
+   "id": "xpeng",
+   "name": "XPeng",
+   "name_ko": "샤오펑",
+   "country": "CN",
+   "group": "body",
+   "segment": [
+    "adas",
+    "robotaxi"
+   ],
+   "one_liner": "카메라 전용 VLA 2.0. 2026.5 로보택시 양산 시작, 유럽 승인 2027 상반기 목표",
+   "listing": {
+    "stage": 4,
+    "label": "뉴욕·홍콩 상장",
+    "ticker": "XPEV"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [
+    "Amap(고덕지도)"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     23,
+     "VLA 2.0 E2E, 자체 칩"
+    ],
+    "scale": [
+     17,
+     "로보택시 양산 개시, 시범 운행 2026"
+    ],
+    "capital": [
+     14,
+     "상장사"
+    ],
+    "execution": [
+     13,
+     "L3 대신 L4 지향으로 노선 변경"
+    ],
+    "open": [
+     8,
+     "자체 칩·자체 플랫폼"
+    ],
+    "geo": [
+     6,
+     "중국 기업, 해외 판매 확대"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-05",
+     "type": "production",
+     "title": "광저우 로보택시 양산 개시",
+     "status": "done"
+    },
+    {
+     "when": "2026",
+     "type": "deploy",
+     "title": "Amap과 로보택시 시범 운행",
+     "status": "planned"
+    },
+    {
+     "when": "2027-H1",
+     "type": "product",
+     "title": "유럽 L4 지향 기능 승인 목표",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "시범 운행 일정",
+    "카메라 전용 방식"
+   ],
+   "src": "https://electrek.co/2026/05/18/xpeng-robotaxi-mass-production-china-first/"
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "name_ko": "오로라",
+   "country": "US",
+   "group": "body",
+   "segment": [
+    "truck"
+   ],
+   "one_liner": "미국 무인 트럭 선두. 20대+ 무인 트럭, 2027 말 1,000대 목표",
+   "listing": {
+    "stage": 4,
+    "label": "나스닥 상장",
+    "ticker": "AUR"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     22,
+     "Aurora Driver, 장거리 고속도로"
+    ],
+    "scale": [
+     7,
+     "무인 트럭 20대+"
+    ],
+    "capital": [
+     14,
+     "상장사, 매출 미미"
+    ],
+    "execution": [
+     11,
+     "생산 램프 약 6주 지연"
+    ],
+    "open": [
+     15,
+     "PACCAR·Volvo 트럭 기반, 부품 외부 조달"
+    ],
+    "geo": [
+     18,
+     "미국"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2027-Q4",
+     "type": "deploy",
+     "title": "무인 트럭 1,000대+",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "램프 지연",
+    "매출 규모"
+   ],
+   "src": "https://quartr.com/events/aurora-innovation-inc-aur-q3-2026_ofyLz9il",
+   "cum_units": {
+    "v": 20,
+    "as_of": "2026-10",
+    "kind": "reported",
+    "note": "무인 트럭 20대+ 투입 중",
+    "src": "https://quartr.com/events/aurora-innovation-inc-aur-q3-2026_ofyLz9il"
+   },
+   "target_2026": {
+    "v": null,
+    "as_of": "2026-10",
+    "kind": "reported",
+    "note": "2027 말 1,000대+ 목표",
+    "src": "https://quartr.com/events/aurora-innovation-inc-aur-q3-2026_ofyLz9il"
+   },
+   "revenue": {
+    "v": 3,
+    "as_of": "2026-09",
+    "kind": "reported",
+    "note": "분기 매출 $3M, 연 약 $9M 전망",
+    "src": "https://quartr.com/events/aurora-innovation-inc-aur-q3-2026_ofyLz9il"
+   }
+  },
+  {
+   "id": "hyundai",
+   "name": "Hyundai Motor Group (42dot)",
+   "name_ko": "현대차그룹(포티투닷)",
+   "country": "KR",
+   "group": "body",
+   "segment": [
+    "sdv",
+    "adas"
+   ],
+   "one_liner": "플레오스 커넥트를 전 차종으로. NVIDIA 기반 L2+ 2028 상반기, 자체 아트리아 AI L2++ 2029 하반기",
+   "listing": {
+    "stage": 5,
+    "label": "상장",
+    "ticker": "005380.KS"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [
+    "NVIDIA",
+    "Motional",
+    "42dot"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     15,
+     "플레오스 OS·아트리아 AI, 테스트카 20여 대"
+    ],
+    "scale": [
+     18,
+     "그랜저·아반떼·아이오닉 3에 플레오스 적용"
+    ],
+    "capital": [
+     19,
+     "그룹 현금 창출력"
+    ],
+    "execution": [
+     10,
+     "자율주행 로드맵 늦은 편(2028~2029)"
+    ],
+    "open": [
+     18,
+     "그룹 부품사 중심이지만 SDV 전환에 외부 SW·센서 수요"
+    ],
+    "geo": [
+     25,
+     "한국"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026",
+     "type": "product",
+     "title": "플레오스 커넥트 그랜저·아반떼·아이오닉 3 적용",
+     "status": "done"
+    },
+    {
+     "when": "2028-H1",
+     "type": "product",
+     "title": "NVIDIA 기반 L2+",
+     "status": "planned"
+    },
+    {
+     "when": "2029-H2",
+     "type": "product",
+     "title": "자체 아트리아 AI 기반 L2++",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "경쟁사 대비 늦은 L2+ 일정",
+    "그룹 내 SW 조직 재편"
+   ],
+   "src": "https://physicalailab.io/hyundai-autonomous-driving-status-42dot-atria-motional/",
+   "kr_watch": true
+  },
+  {
+   "id": "gm",
+   "name": "General Motors",
+   "name_ko": "GM",
+   "country": "US",
+   "group": "body",
+   "segment": [
+    "adas",
+    "sdv"
+   ],
+   "one_liner": "슈퍼크루즈 확대 후 2028 에스컬레이드 IQ에 '눈 뗀' 자율주행",
+   "listing": {
+    "stage": 4,
+    "label": "상장",
+    "ticker": "GM"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     17,
+     "슈퍼크루즈 + 지도 없는 고속도로 eyes-off 개발"
+    ],
+    "scale": [
+     16,
+     "북미 대량 판매"
+    ],
+    "capital": [
+     17,
+     "상장 완성차"
+    ],
+    "execution": [
+     12,
+     "크루즈 로보택시 철수 이력"
+    ],
+    "open": [
+     18,
+     "부품 외부 조달 비중 큼"
+    ],
+    "geo": [
+     20,
+     "미국 — 한국 부품사 기존 거래 많음"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2028",
+     "type": "product",
+     "title": "에스컬레이드 IQ eyes-off 출시",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "일정",
+    "크루즈 철수 후 역량"
+   ],
+   "src": "https://techcrunch.com/2025/10/22/gm-to-introduce-eyes-off-hands-off-driving-system-in-2028"
+  },
+  {
+   "id": "mercedes",
+   "name": "Mercedes-Benz",
+   "name_ko": "메르세데스-벤츠",
+   "country": "DE",
+   "group": "body",
+   "segment": [
+    "adas",
+    "sdv"
+   ],
+   "one_liner": "미국에서 상용 L3(드라이브 파일럿) 판매 중 — 캘리포니아·네바다 정체 구간 한정",
+   "listing": {
+    "stage": 4,
+    "label": "상장",
+    "ticker": "MBG.DE"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     19,
+     "L3 인증 이력, MB.OS"
+    ],
+    "scale": [
+     12,
+     "L3는 소량 옵션"
+    ],
+    "capital": [
+     17,
+     "상장 완성차"
+    ],
+    "execution": [
+     14,
+     "L3 상용화 이행"
+    ],
+    "open": [
+     17,
+     "티어1 조달 구조"
+    ],
+    "geo": [
+     19,
+     "유럽·미국"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026",
+     "type": "product",
+     "title": "드라이브 파일럿 L3 판매(CA·NV)",
+     "status": "done"
+    }
+   ],
+   "risks": [
+    "L3 수요",
+    "중국 시장 부진"
+   ],
+   "src": "https://www.edmunds.com/car-news/lucid-rivian-tesla-self-driving-cars.html"
+  },
+  {
+   "id": "rivian",
+   "name": "Rivian",
+   "name_ko": "리비안",
+   "country": "US",
+   "group": "body",
+   "segment": [
+    "adas",
+    "sdv"
+   ],
+   "one_liner": "자체 대형 주행 모델(LDM)로 'Universal Hands-Free', R2 라이다·자율주행 컴퓨터로 eyes-off",
+   "listing": {
+    "stage": 4,
+    "label": "상장",
+    "ticker": "RIVN"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     17,
+     "LDM·자체 컴퓨터, VW와 SW 합작"
+    ],
+    "scale": [
+     8,
+     "판매량 소규모"
+    ],
+    "capital": [
+     12,
+     "VW 투자"
+    ],
+    "execution": [
+     11,
+     "eyes-off는 R2 하드웨어 이후"
+    ],
+    "open": [
+     18,
+     "부품 외부 조달"
+    ],
+    "geo": [
+     20,
+     "미국"
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026",
+     "type": "product",
+     "title": "Universal Hands-Free",
+     "status": "done"
+    },
+    {
+     "when": "2027",
+     "type": "product",
+     "title": "R2 라이다·자율주행 컴퓨터 기반 eyes-off",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "R2 일정",
+    "현금 소진"
+   ],
+   "src": "https://spectrum.ieee.org/rivian-self-driving"
+  },
+  {
+   "id": "mobileye",
+   "name": "Mobileye",
+   "name_ko": "모빌아이",
+   "country": "IL",
+   "group": "brain",
+   "segment": [
+    "chip",
+    "adas",
+    "robotaxi"
+   ],
+   "one_liner": "ADAS 칩 출하 1위권. 3분기 EyeQ 950만 개, 슈퍼비전 연 6.5만 대 전망",
+   "listing": {
+    "stage": 4,
+    "label": "나스닥 상장",
+    "ticker": "MBLY",
+    "note": "인텔 지배"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [
+    "완성차 다수",
+    "VW(MOIA 함부르크)",
+    "Stellantis"
+   ],
+   "partners": [],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     23,
+     "EyeQ·REM 지도·슈퍼비전/쇼퍼"
+    ],
+    "scale": [
+     27,
+     "EyeQ 분기 950만 개"
+    ],
+    "capital": [
+     16,
+     "상장, 인텔 지배"
+    ],
+    "execution": [
+     14,
+     "로보택시 일정 지연 이력"
+    ],
+    "open": [
+     0,
+     ""
+    ],
+    "geo": [
+     0,
+     ""
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-09",
+     "type": "deploy",
+     "title": "함부르크 무인 셔틀 공공 운행(안전요원 탑승)",
+     "status": "done"
+    },
+    {
+     "when": "2027",
+     "type": "deploy",
+     "title": "미국 대도시 자체 로보택시 약 100대",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "중국 매출 비중·단가 하락",
+    "로보택시 일정"
+   ],
+   "src": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm",
+   "revenue": {
+    "v": 492,
+    "as_of": "2026-09",
+    "kind": "official",
+    "note": "분기 매출 $492M(-2%), 연간 약 $20.1억 전망",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm"
+   },
+   "cum_units": {
+    "v": null,
+    "as_of": "2026-09",
+    "kind": "official",
+    "note": "EyeQ 분기 950만 개(칩 개수 — 차량 운행 대수가 아님)",
+    "src": "https://www.sec.gov/Archives/edgar/data/0001910139/000110465926119830/tm2628197d1_ex99-1.htm"
+   }
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA (Hyperion·Thor)",
+   "name_ko": "엔비디아",
+   "country": "US",
+   "group": "brain",
+   "segment": [
+    "chip",
+    "platform"
+   ],
+   "one_liner": "L4 레퍼런스 플랫폼 Hyperion. BYD·Geely·Nissan 채택, Uber와 2028까지 28개 시장",
+   "listing": {
+    "stage": 4,
+    "label": "상장",
+    "ticker": "NVDA"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [
+    "BYD",
+    "Geely",
+    "Isuzu",
+    "Nissan",
+    "Uber",
+    "Lyft",
+    "Grab"
+   ],
+   "partners": [
+    "Uber",
+    "Foxconn"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     29,
+     "Thor 칩·시뮬레이션·Alpamayo 모델 풀스택"
+    ],
+    "scale": [
+     20,
+     "완성차·로보택시 다수 채택"
+    ],
+    "capital": [
+     20,
+     ""
+    ],
+    "execution": [
+     16,
+     "발표 일정 대체로 이행"
+    ],
+    "open": [
+     0,
+     ""
+    ],
+    "geo": [
+     0,
+     ""
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2027-H1",
+     "type": "deploy",
+     "title": "Uber와 LA·샌프란시스코 풀스택 로보택시",
+     "status": "planned"
+    },
+    {
+     "when": "2028",
+     "type": "deploy",
+     "title": "Uber 28개 시장",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "중국 수출 규제"
+   ],
+   "src": "https://nvidianews.nvidia.com/news/drive-hyperion-level-4"
+  },
+  {
+   "id": "horizon",
+   "name": "Horizon Robotics",
+   "name_ko": "호라이즌 로보틱스",
+   "country": "CN",
+   "group": "brain",
+   "segment": [
+    "chip",
+    "adas"
+   ],
+   "one_liner": "중국 ADAS 칩 1위권. 상반기 출하 222만 개, 2026 연 500만 개 목표",
+   "listing": {
+    "stage": 4,
+    "label": "홍콩 상장",
+    "ticker": "9660.HK"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     22,
+     "Journey 6·HSD 도심 NOA"
+    ],
+    "scale": [
+     24,
+     "상반기 222만 개, 누적 1,500만 개"
+    ],
+    "capital": [
+     15,
+     "상장, 조정 손실 확대"
+    ],
+    "execution": [
+     14,
+     "J6P 대량 출하 확인 안 됨"
+    ],
+    "open": [
+     0,
+     ""
+    ],
+    "geo": [
+     0,
+     ""
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-Q4",
+     "type": "production",
+     "title": "칩 연 500만 개",
+     "status": "planned"
+    },
+    {
+     "when": "2027",
+     "type": "product",
+     "title": "Journey 7 출시",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "J6P 램프",
+    "적자"
+   ],
+   "src": "https://chinaevhome.com/2026/09/01/horizon-robotics-h1-revenue-rises-32-9-as-adjusted-net-loss-widens-25-4/",
+   "revenue": {
+    "v": 305.7,
+    "as_of": "2026-06",
+    "kind": "official",
+    "note": "상반기 매출 RMB20.55억(+33%)",
+    "src": "https://chinaevhome.com/2026/09/01/horizon-robotics-h1-revenue-rises-32-9-as-adjusted-net-loss-widens-25-4/"
+   }
+  },
+  {
+   "id": "momenta",
+   "name": "Momenta",
+   "name_ko": "모멘타",
+   "country": "CN",
+   "group": "brain",
+   "segment": [
+    "software",
+    "robotaxi"
+   ],
+   "one_liner": "2026.7 홍콩 상장($7.5억 조달, 밸류 약 $90억). 보쉬 통해 유럽 완성차에 알고리즘 공급",
+   "listing": {
+    "stage": 4,
+    "label": "홍콩 상장",
+    "ticker": "6880.HK"
+   },
+   "products": [],
+   "production": [],
+   "funding": [
+    {
+     "date": "2026-07-08",
+     "round": "IPO",
+     "amount": 752,
+     "lead": "GIC·Fidelity·BlackRock(코너스톤)",
+     "src": "https://thenextweb.com/news/momenta-hong-kong-ipo-self-driving"
+    }
+   ],
+   "customers": [],
+   "partners": [
+    "Bosch",
+    "Uber"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     22,
+     "데이터 플라이휠 기반 도심 NOA"
+    ],
+    "scale": [
+     19,
+     "중국 다수 완성차 탑재"
+    ],
+    "capital": [
+     15,
+     "IPO $7.5억"
+    ],
+    "execution": [
+     14,
+     ""
+    ],
+    "open": [
+     0,
+     ""
+    ],
+    "geo": [
+     0,
+     ""
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-07",
+     "type": "ipo",
+     "title": "홍콩 상장",
+     "status": "done"
+    }
+   ],
+   "risks": [
+    "상장 후 주가",
+    "해외 확장"
+   ],
+   "src": "https://thenextweb.com/news/momenta-hong-kong-ipo-self-driving",
+   "valuation": {
+    "v": 9000,
+    "as_of": "2026-07",
+    "kind": "reported",
+    "note": "IPO 시점 약 $90억",
+    "src": "https://thenextweb.com/news/momenta-hong-kong-ipo-self-driving"
+   }
+  },
+  {
+   "id": "huawei",
+   "name": "Huawei Qiankun (ADS)",
+   "name_ko": "화웨이 첸쿤",
+   "country": "CN",
+   "group": "brain",
+   "segment": [
+    "software",
+    "chip"
+   ],
+   "one_liner": "ADS 5.0으로 L3 확대 단계. 7개 도시 고속 L3 시험",
+   "listing": {
+    "stage": 0,
+    "label": "비상장(화웨이 사업부)"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     25,
+     "ADS 5.0·자체 칩·HIMA 연합"
+    ],
+    "scale": [
+     20,
+     "HIMA 연합 차량 다수"
+    ],
+    "capital": [
+     17,
+     "화웨이"
+    ],
+    "execution": [
+     14,
+     ""
+    ],
+    "open": [
+     0,
+     ""
+    ],
+    "geo": [
+     0,
+     ""
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-11",
+     "type": "product",
+     "title": "ADS 5.0 Ultra 첫 양산차(GAC 아이스타랜드 GT7)",
+     "status": "done"
+    }
+   ],
+   "risks": [
+    "미국 제재"
+   ],
+   "src": "https://note.com/kagawatomo/n/n8567f499c9ad?hl=en"
+  },
+  {
+   "id": "wayve",
+   "name": "Wayve",
+   "name_ko": "웨이브",
+   "country": "GB",
+   "group": "brain",
+   "segment": [
+    "software",
+    "robotaxi"
+   ],
+   "one_liner": "E2E 임바디드 AI. 2026.2 $12억(밸류 $86억), 닛산 프로파일럿 2027, Uber 런던 시범",
+   "listing": {
+    "stage": 0,
+    "label": "비상장"
+   },
+   "products": [],
+   "production": [],
+   "funding": [
+    {
+     "date": "2026-02-24",
+     "round": "Series D",
+     "amount": 1200,
+     "lead": "Eclipse·Balderton·SoftBank VF2",
+     "src": "https://techcrunch.com/2026/02/24/self-driving-tech-startup-wayve-raises-1-2b-from-nvidia-uber-and-three-automakers"
+    }
+   ],
+   "customers": [],
+   "partners": [
+    "Nissan",
+    "Uber",
+    "NVIDIA",
+    "Mercedes-Benz",
+    "Stellantis"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     22,
+     "E2E 모델, 지도 없이 여러 도시 적응"
+    ],
+    "scale": [
+     8,
+     "양산 탑재 전"
+    ],
+    "capital": [
+     17,
+     "$12억 시리즈 D"
+    ],
+    "execution": [
+     13,
+     ""
+    ],
+    "open": [
+     0,
+     ""
+    ],
+    "geo": [
+     0,
+     ""
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2026-Q4",
+     "type": "deploy",
+     "title": "Uber와 런던 시범",
+     "status": "planned"
+    },
+    {
+     "when": "2027",
+     "type": "product",
+     "title": "닛산 프로파일럿 탑재",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "양산 이력 없음"
+   ],
+   "src": "https://techcrunch.com/2026/02/24/self-driving-tech-startup-wayve-raises-1-2b-from-nvidia-uber-and-three-automakers",
+   "valuation": {
+    "v": 8600,
+    "as_of": "2026-02",
+    "kind": "reported",
+    "note": "포스트머니 $86억",
+    "src": "https://tech.eu/2026/02/25/wayve-raises-12b-at-86b-valuation-to-scale-embodied-ai-for-autonomous-driving/"
+   }
+  },
+  {
+   "id": "stradvision",
+   "name": "STRADVISION",
+   "name_ko": "스트라드비젼",
+   "country": "KR",
+   "group": "brain",
+   "segment": [
+    "software"
+   ],
+   "one_liner": "카메라 인지 SW. 누적 500만 대+, 2026 상반기 신규 개발 계약 약 390억 원",
+   "listing": {
+    "stage": 0,
+    "label": "비상장"
+   },
+   "products": [],
+   "production": [],
+   "funding": [],
+   "customers": [],
+   "partners": [
+    "Renesas"
+   ],
+   "sourcing": {
+    "mode": "",
+    "suppliers": [],
+    "note": ""
+   },
+   "scores": {
+    "tech": [
+     15,
+     "경량 인지 SW SVNet, E2E 개발"
+    ],
+    "scale": [
+     14,
+     "누적 500만 대+ 양산 적용"
+    ],
+    "capital": [
+     8,
+     "비상장 스타트업"
+    ],
+    "execution": [
+     14,
+     "수주 확대"
+    ],
+    "open": [
+     0,
+     ""
+    ],
+    "geo": [
+     0,
+     ""
+    ]
+   },
+   "roadmap": [
+    {
+     "when": "2027-H2",
+     "type": "product",
+     "title": "E2E 자율주행 고객 양산 적용 목표",
+     "status": "planned"
+    }
+   ],
+   "risks": [
+    "로열티 단가",
+    "글로벌 경쟁"
+   ],
+   "src": "https://www.ddaily.co.kr/page/view/2026051815245229805",
+   "kr_watch": true
+  }
+ ]
+}

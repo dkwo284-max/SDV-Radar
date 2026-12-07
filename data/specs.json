@@ -1,0 +1,172 @@
+{
+ "_about": "엔지니어용 자율주행 스택 스펙. 값이 없거나 출처가 엇갈려 확인이 안 되면 null. kind: official(제조사) / reported(보도·제3자). actuator 키는 이 앱에서 '센서 구성'을 뜻한다(camera_only 카메라 전용 / camera_radar 카메라+레이더 / multi 카메라+라이다+레이더 / chip 연산 칩 단품). 이 값이 바뀌면 변화 로그에 '스펙 변화'로 남는다.",
+ "as_of": "2026-12-07",
+ "fields": [
+  {
+   "id": "level",
+   "label": "단계(L)",
+   "unit": ""
+  },
+  {
+   "id": "cameras",
+   "label": "카메라",
+   "unit": ""
+  },
+  {
+   "id": "lidars",
+   "label": "라이다",
+   "unit": ""
+  },
+  {
+   "id": "radars",
+   "label": "레이더",
+   "unit": ""
+  },
+  {
+   "id": "compute_tops",
+   "label": "연산 성능",
+   "unit": "TOPS"
+  },
+  {
+   "id": "price_usd",
+   "label": "소비자 가격",
+   "unit": "USD"
+  }
+ ],
+ "actuators": {
+  "camera_only": "카메라 전용(비전)",
+  "camera_radar": "카메라 + 레이더",
+  "multi": "카메라 + 라이다 + 레이더",
+  "chip": "연산 칩(단품)"
+ },
+ "models": [
+  {
+   "id": "waymo6",
+   "company": "waymo",
+   "model": "Waymo Driver 6세대",
+   "form": "로보택시",
+   "level": 4,
+   "cameras": 13,
+   "lidars": 4,
+   "radars": 6,
+   "compute_tops": null,
+   "price_usd": null,
+   "actuator": "multi",
+   "kind": "official",
+   "note": "제조사 발표(2024.8). 5세대보다 센서 수를 줄여 원가를 낮춘 세대",
+   "src": "https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/"
+  },
+  {
+   "id": "waymo5",
+   "company": "waymo",
+   "model": "Waymo Driver 5세대",
+   "form": "로보택시",
+   "level": 4,
+   "cameras": 29,
+   "lidars": 5,
+   "radars": 6,
+   "compute_tops": null,
+   "price_usd": null,
+   "actuator": "multi",
+   "kind": "official",
+   "note": "제조사 발표(2020.3). 현재 운행 차량 대부분(재규어 I-PACE)에 장착",
+   "src": "https://waymo.com/blog/2020/03/introducing-5th-generation-waymo-driver/"
+  },
+  {
+   "id": "tesla_fsd",
+   "company": "tesla",
+   "model": "FSD (Supervised) · HW4",
+   "form": "개인차",
+   "level": 2,
+   "cameras": 8,
+   "lidars": 0,
+   "radars": null,
+   "compute_tops": null,
+   "price_usd": null,
+   "actuator": "camera_only",
+   "kind": "reported",
+   "note": "운전자 감독이 필요한 L2. 2026년부터 일시불 판매를 끝내고 월 구독으로 전환했다는 보도 — 가격은 확인 후 기입. 칩 성능은 공식 미공개",
+   "src": "https://www.tesla.com/support/autopilot"
+  },
+  {
+   "id": "cybercab",
+   "company": "tesla",
+   "model": "Cybercab",
+   "form": "로보택시",
+   "level": 4,
+   "cameras": null,
+   "lidars": 0,
+   "radars": null,
+   "compute_tops": null,
+   "price_usd": null,
+   "actuator": "camera_only",
+   "kind": "reported",
+   "note": "운전대·페달 없는 전용 차량. 카메라 전용 방식이라는 점 외 센서 수는 공식 미공개",
+   "src": "https://www.tesla.com/we-robot"
+  },
+  {
+   "id": "mercedes_dp",
+   "company": "mercedes",
+   "model": "Drive Pilot",
+   "form": "개인차",
+   "level": 3,
+   "cameras": null,
+   "lidars": 1,
+   "radars": null,
+   "compute_tops": null,
+   "price_usd": null,
+   "actuator": "multi",
+   "kind": "official",
+   "note": "조건부 자율주행(L3) 인증 — 정해진 고속도로·속도에서 운전자가 시선을 뗄 수 있음. 라이다 1개 탑재. 가격은 지역·연식별로 달라 미기재",
+   "src": "https://group.mercedes-benz.com/innovation/product-innovation/autonomous-driving/drive-pilot-95-kmh.html"
+  },
+  {
+   "id": "thor",
+   "company": "nvidia",
+   "model": "DRIVE AGX Thor",
+   "form": "칩",
+   "level": null,
+   "cameras": null,
+   "lidars": null,
+   "radars": null,
+   "compute_tops": 1000,
+   "price_usd": null,
+   "actuator": "chip",
+   "kind": "official",
+   "note": "INT8 기준 1,000 TOPS(엔비디아는 FP4 2,000 TFLOPS 로도 표기) — 칩끼리 정밀도 기준이 달라 직접 비교는 주의",
+   "src": "https://www.nvidia.com/en-us/self-driving-cars/in-vehicle-computing/"
+  },
+  {
+   "id": "j6p",
+   "company": "horizon",
+   "model": "Journey 6P",
+   "form": "칩",
+   "level": null,
+   "cameras": null,
+   "lidars": null,
+   "radars": null,
+   "compute_tops": 560,
+   "price_usd": null,
+   "actuator": "chip",
+   "kind": "official",
+   "note": "호라이즌 로보틱스 최상위 칩. 도시 NOA(고속·도심 내비게이션 주행)용",
+   "src": "https://en.horizon.auto/"
+  },
+  {
+   "id": "eyeq6h",
+   "company": "mobileye",
+   "model": "EyeQ6 High",
+   "form": "칩",
+   "level": null,
+   "cameras": null,
+   "lidars": null,
+   "radars": null,
+   "compute_tops": 34,
+   "price_usd": null,
+   "actuator": "chip",
+   "kind": "official",
+   "note": "저전력 전용 가속기 구조 — 범용 TOPS 숫자만으로 성능을 비교하기 어렵다",
+   "src": "https://www.mobileye.com/technology/eyeq-chip/"
+  }
+ ]
+}

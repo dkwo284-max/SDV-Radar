@@ -1,0 +1,76 @@
+{
+ "as_of": "2026-12-07",
+ "note": "학회·전시회·기업 발표 행사 큐레이션. 날짜는 공식 페이지 기준이며 status=tentative 는 출처끼리 날짜가 다르거나 아직 공식 확정 전. watch 는 '주목할 기업'(참가 확정 아님). 매주 scripts/conf_check.py 가 링크 생존만 점검(AI 미사용).",
+ "items": [
+  {
+   "id": "ces-2027",
+   "name": "CES 2027",
+   "kind": "expo",
+   "region": "US",
+   "start": "2027-01-06",
+   "end": "2027-01-09",
+   "city": "Las Vegas, NV",
+   "status": "confirmed",
+   "url": "https://www.ces.tech/",
+   "why": "완성차·칩·라이다 업체의 차세대 자율주행·SDV 플랫폼 발표가 몰리는 연초 최대 무대. 한국 부품사 고객 미팅 수요도 가장 큼",
+   "watch": [
+    "nvidia",
+    "mobileye",
+    "hyundai",
+    "waymo",
+    "zoox"
+   ],
+   "roles": [
+    "exec",
+    "strategy",
+    "engineer"
+   ]
+  },
+  {
+   "id": "auto-shanghai-2027",
+   "name": "Auto Shanghai 2027",
+   "kind": "asia",
+   "region": "CN",
+   "start": "2027-04-23",
+   "end": "2027-05-02",
+   "city": "Shanghai",
+   "status": "tentative",
+   "url": "https://www.autoshanghai.org/",
+   "why": "중국 완성차·칩(호라이즌·화웨이)·로보택시 업체의 신차와 운전 보조 탑재 현황을 한 번에 보는 행사. 날짜는 보도 기준이라 공식 확정 전",
+   "watch": [
+    "xpeng",
+    "horizon",
+    "huawei",
+    "momenta",
+    "baidu"
+   ],
+   "roles": [
+    "exec",
+    "strategy"
+   ]
+  },
+  {
+   "id": "iaa-2027",
+   "name": "IAA Mobility 2027",
+   "kind": "expo",
+   "region": "EU",
+   "start": "2027-09-07",
+   "end": "2027-09-12",
+   "city": "Munich",
+   "status": "confirmed",
+   "url": "https://www.iaa-mobility.com/",
+   "why": "유럽 완성차·티어1의 SDV 아키텍처·L3 확대 발표 무대. 유럽 규제(UNECE)와 공급망 방향을 읽기 좋음",
+   "watch": [
+    "mercedes",
+    "mobileye",
+    "wayve",
+    "nvidia"
+   ],
+   "roles": [
+    "exec",
+    "strategy",
+    "engineer"
+   ]
+  }
+ ]
+}

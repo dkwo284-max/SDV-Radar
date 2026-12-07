@@ -1,0 +1,325 @@
+{
+ "_about": "Phase 2 자동 수집 설정. news 는 기업별 Google 뉴스 검색어(lang: en 또는 ko), tickers 는 Yahoo Finance 심볼.",
+ "app_url": "https://dkwo284-max.github.io/SDV_Radar/",
+ "news": {
+  "lookback_days": 7,
+  "keep_days": 120,
+  "per_company": 3,
+  "max_ai_items": 60,
+  "min_new_extra_run": 6,
+  "queries": {
+   "_market": [
+    [
+     "robotaxi",
+     "en"
+    ],
+    [
+     "autonomous driving",
+     "en"
+    ],
+    [
+     "software-defined vehicle",
+     "en"
+    ],
+    [
+     "자율주행",
+     "ko"
+    ],
+    [
+     "SDV 소프트웨어 중심 자동차",
+     "ko"
+    ]
+   ],
+   "waymo": [
+    [
+     "Waymo",
+     "en"
+    ]
+   ],
+   "tesla": [
+    [
+     "Tesla FSD OR \"Tesla robotaxi\" OR Cybercab",
+     "en"
+    ]
+   ],
+   "baidu": [
+    [
+     "\"Apollo Go\" OR \"Baidu robotaxi\"",
+     "en"
+    ]
+   ],
+   "pony": [
+    [
+     "\"Pony.ai\"",
+     "en"
+    ]
+   ],
+   "weride": [
+    [
+     "WeRide",
+     "en"
+    ]
+   ],
+   "zoox": [
+    [
+     "Zoox robotaxi",
+     "en"
+    ]
+   ],
+   "motional": [
+    [
+     "Motional",
+     "en"
+    ],
+    [
+     "모셔널",
+     "ko"
+    ]
+   ],
+   "xpeng": [
+    [
+     "XPeng autonomous OR \"XPeng robotaxi\" OR XNGP",
+     "en"
+    ]
+   ],
+   "aurora": [
+    [
+     "\"Aurora Innovation\" truck",
+     "en"
+    ]
+   ],
+   "hyundai": [
+    [
+     "현대차 자율주행 OR 현대차 SDV",
+     "ko"
+    ],
+    [
+     "Hyundai \"software-defined\" OR Hyundai autonomous",
+     "en"
+    ]
+   ],
+   "gm": [
+    [
+     "GM \"Super Cruise\" OR \"GM autonomous\"",
+     "en"
+    ]
+   ],
+   "mercedes": [
+    [
+     "Mercedes \"Drive Pilot\" OR Mercedes \"Level 3\"",
+     "en"
+    ]
+   ],
+   "rivian": [
+    [
+     "Rivian autonomy",
+     "en"
+    ]
+   ],
+   "mobileye": [
+    [
+     "Mobileye",
+     "en"
+    ]
+   ],
+   "nvidia": [
+    [
+     "NVIDIA DRIVE OR \"NVIDIA autonomous\"",
+     "en"
+    ]
+   ],
+   "horizon": [
+    [
+     "\"Horizon Robotics\"",
+     "en"
+    ]
+   ],
+   "momenta": [
+    [
+     "Momenta autonomous",
+     "en"
+    ]
+   ],
+   "huawei": [
+    [
+     "Huawei ADS OR \"Huawei Qiankun\"",
+     "en"
+    ]
+   ],
+   "wayve": [
+    [
+     "Wayve",
+     "en"
+    ]
+   ],
+   "stradvision": [
+    [
+     "스트라드비젼",
+     "ko"
+    ],
+    [
+     "StradVision",
+     "en"
+    ]
+   ]
+  },
+  "per_company_patent": 2,
+  "patent_queries": {
+   "_market": [
+    [
+     "autonomous driving (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ],
+    [
+     "자율주행 특허",
+     "ko"
+    ],
+    [
+     "lidar (patent OR lawsuit OR 专利)",
+     "en"
+    ]
+   ],
+   "waymo": [
+    [
+     "Waymo (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "tesla": [
+    [
+     "Tesla FSD OR Autopilot (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "baidu": [
+    [
+     "Baidu Apollo (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "pony": [
+    [
+     "\"Pony.ai\" (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "weride": [
+    [
+     "WeRide (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "zoox": [
+    [
+     "Zoox (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "mobileye": [
+    [
+     "Mobileye (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "nvidia": [
+    [
+     "NVIDIA DRIVE (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "horizon": [
+    [
+     "\"Horizon Robotics\" (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "huawei": [
+    [
+     "Huawei autonomous driving (patent OR patents OR lawsuit OR licensing)",
+     "en"
+    ]
+   ],
+   "hyundai": [
+    [
+     "현대차 자율주행 특허",
+     "ko"
+    ]
+   ],
+   "stradvision": [
+    [
+     "스트라드비젼 특허",
+     "ko"
+    ]
+   ]
+  },
+  "lookback_days_patent": 30,
+  "backfill_days": 30,
+  "per_company_backfill": 8,
+  "per_company_patent_backfill": 4,
+  "retry_days": 30
+ },
+ "tickers": {
+  "waymo": "GOOGL",
+  "tesla": "TSLA",
+  "baidu": "BIDU",
+  "pony": "PONY",
+  "weride": "WRD",
+  "zoox": "AMZN",
+  "hyundai": "005380.KS",
+  "xpeng": "XPEV",
+  "aurora": "AUR",
+  "gm": "GM",
+  "mercedes": "MBG.DE",
+  "rivian": "RIVN",
+  "mobileye": "MBLY",
+  "nvidia": "NVDA",
+  "horizon": "9660.HK"
+ },
+ "ticker_notes": {
+  "waymo": "Alphabet(모회사)",
+  "zoox": "Amazon(모회사)",
+  "hyundai": "현대차(모셔널 대주주)"
+ },
+ "supplier_tickers": {
+  "현대모비스": "012330.KS",
+  "HL만도": "204320.KS",
+  "LG이노텍": "011070.KS",
+  "삼성전기": "009150.KS",
+  "LG전자": "066570.KS",
+  "Hesai": "HSAI",
+  "Ouster": "OUST",
+  "Continental": "CON.DE",
+  "Denso": "6902.T",
+  "Aptiv": "APTV",
+  "Qualcomm": "QCOM"
+ },
+ "supplier_notes": {
+  "LG전자": "VS(전장) 사업부",
+  "Qualcomm": "Snapdragon Ride"
+ },
+ "llm": {
+  "models": [
+   "gemini-3.8-flash-lite",
+   "gemini-flash-lite-latest",
+   "gemini-3.8-flash",
+   "gemini-flash-latest"
+  ],
+  "models_production": [
+   "gemini-3.8-flash",
+   "gemini-flash-latest",
+   "gemini-flash-lite-latest"
+  ],
+  "max_requests_per_run": 6,
+  "guaranteed": 3,
+  "expected_per_run": 1,
+  "timeout_seconds": 240,
+  "max_http_attempts": 6,
+  "enabled": true,
+  "models_insight_production": [
+   "gemini-4-hydrogen",
+   "gemini-3.8-flash",
+   "gemini-flash-latest",
+   "gemini-flash-lite-latest"
+  ]
+ }
+}

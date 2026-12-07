@@ -1,0 +1,439 @@
+{
+ "_about": "전략 데이터: 국가 경쟁력, 용도, 기술 로드맵, 신호(signpost), 진입 옵션. 점수는 공개 정보 기반 분석(추정)이며 근거를 함께 적는다.",
+ "as_of": "2026-12-07",
+ "countries": {
+  "owner_basis": {
+   "KR": {
+    "companies": [
+     "motional"
+    ],
+    "weight": 0.3,
+    "axis_map": {
+     "ai": "tech",
+     "capital": "capital",
+     "cost": "scale"
+    },
+    "note": "소유 기준 점수 = 위치 기준 점수 + (한국 계열 기업의 해당 축 점수를 10점 만점으로 환산한 값 − 위치 기준 점수) × 가중치. 기업 점수가 더 높은 축만 올리고 내리지 않습니다. 모셔널(미국 본사, 현대차그룹 소유)을 한국 몫으로 반영합니다."
+   }
+  },
+  "axes": [
+   {
+    "id": "ai",
+    "label": "AI·소프트웨어"
+   },
+   {
+    "id": "supply",
+    "label": "부품 공급망"
+   },
+   {
+    "id": "capital",
+    "label": "자본"
+   },
+   {
+    "id": "cost",
+    "label": "운행 규모"
+   },
+   {
+    "id": "policy",
+    "label": "규제·정책"
+   },
+   {
+    "id": "demand",
+    "label": "수요 시장"
+   }
+  ],
+  "items": [
+   {
+    "id": "US",
+    "name": "미국",
+    "scores": {
+     "ai": 10,
+     "supply": 6,
+     "capital": 10,
+     "cost": 8,
+     "policy": 7,
+     "demand": 9
+    },
+    "why": "웨이모(14개 도시 주 50만 건+)·테슬라·죽스가 무인 상용 운행을 주도하고 NVIDIA 가 칩·플랫폼 표준. NHTSA 가 2026년 상용 면제 절차를 간소화했지만 연방 자율주행 법은 아직 없음",
+    "for_kr": "이중화 제동·조향·카메라 모듈 등 하드웨어 공급 기회. 중국 부품 배제 흐름에서 비중국 공급처 가치"
+   },
+   {
+    "id": "CN",
+    "name": "중국",
+    "scores": {
+     "ai": 9,
+     "supply": 10,
+     "capital": 8,
+     "cost": 8,
+     "policy": 9,
+     "demand": 10
+    },
+    "why": "바이두·포니·위라이드가 로보택시를, 화웨이·호라이즌·모멘타가 ADAS 를 장악. 라이다(헤사이) 물량·단가 주도, L3 승인과 강제 표준(GB 44721) 정비",
+    "for_kr": "자국 조달 원칙이라 진입 여지 작음. 원가 기준점이자 중동·유럽에서 만나는 경쟁자"
+   },
+   {
+    "id": "KR",
+    "name": "한국",
+    "scores": {
+     "ai": 4,
+     "supply": 7,
+     "capital": 5,
+     "cost": 2,
+     "policy": 5,
+     "demand": 6
+    },
+    "why": "현대차그룹 SDV(플레오스) 전환, 모비스·HL만도의 제동·조향·제어기, LG이노텍·삼성전기 카메라. 로보택시는 실증 단계(강남 심야 택시 7대, 광주 실증도시 약 200대)",
+    "for_kr": "현대차그룹 SDV·실증도시 사업으로 레퍼런스를 쌓고 해외 로보택시 차량 공급망에 진입"
+   },
+   {
+    "id": "EU",
+    "name": "유럽",
+    "scores": {
+     "ai": 6,
+     "supply": 8,
+     "capital": 6,
+     "cost": 3,
+     "policy": 6,
+     "demand": 7
+    },
+    "why": "메르세데스 L3, 웨이브(영국)·모빌아이 셔틀(함부르크). 보쉬·ZF·콘티넨탈 등 티어1 강국. 네덜란드가 FSD 감독형 첫 승인",
+    "for_kr": "티어1 은 경쟁자이자 협력 상대. 유럽 완성차 SDV 전환에 맞춘 제어기·SW 협력"
+   },
+   {
+    "id": "JP",
+    "name": "일본",
+    "scores": {
+     "ai": 4,
+     "supply": 8,
+     "capital": 6,
+     "cost": 2,
+     "policy": 6,
+     "demand": 6
+    },
+    "why": "소니 이미지 센서·토요타 그룹. 닛산이 웨이브 탑재(2027), 웨이모 도쿄 진출 추진",
+    "for_kr": "이미지 센서는 경쟁 불가 영역 — 모듈·조립 단계에서 협력"
+   }
+  ]
+ },
+ "applications": {
+  "items": [
+   {
+    "id": "robotaxi",
+    "name": "로보택시",
+    "now": "유료 무인 운행",
+    "scale": "2027~2030",
+    "note": "웨이모·바이두·포니·위라이드·테슬라·죽스. 골드만삭스 2030 약 100만 대"
+   },
+   {
+    "id": "adas",
+    "name": "소비자 차량 L2+/L3",
+    "now": "대량 판매",
+    "scale": "2026~2028",
+    "note": "도심 NOA 가 중국에서 대중화, 미국은 L3 소량(메르세데스), eyes-off 는 2027~2028"
+   },
+   {
+    "id": "truck",
+    "name": "무인 트럭",
+    "now": "초기 상용",
+    "scale": "2027~2029",
+    "note": "오로라 20대+ → 2027 말 1,000대 목표"
+   },
+   {
+    "id": "shuttle",
+    "name": "셔틀·로보버스",
+    "now": "시범",
+    "scale": "2027~",
+    "note": "위라이드 로보버스, 모빌아이·MOIA 함부르크"
+   },
+   {
+    "id": "sdv",
+    "name": "SDV 플랫폼(OS·OTA)",
+    "now": "전환 중",
+    "scale": "2026~2029",
+    "note": "현대 플레오스, 메르세데스 MB.OS, 리비안-VW"
+   }
+  ],
+  "matrix": {
+   "waymo": {
+    "robotaxi": 3
+   },
+   "tesla": {
+    "robotaxi": 2,
+    "adas": 3
+   },
+   "baidu": {
+    "robotaxi": 3
+   },
+   "pony": {
+    "robotaxi": 3,
+    "truck": 1
+   },
+   "weride": {
+    "robotaxi": 3,
+    "shuttle": 2
+   },
+   "zoox": {
+    "robotaxi": 2
+   },
+   "motional": {
+    "robotaxi": 1
+   },
+   "xpeng": {
+    "adas": 3,
+    "robotaxi": 1
+   },
+   "aurora": {
+    "truck": 3
+   },
+   "hyundai": {
+    "sdv": 2,
+    "adas": 1
+   },
+   "gm": {
+    "adas": 2,
+    "sdv": 2
+   },
+   "mercedes": {
+    "adas": 2,
+    "sdv": 2
+   },
+   "rivian": {
+    "adas": 1,
+    "sdv": 2
+   },
+   "mobileye": {
+    "adas": 3,
+    "shuttle": 1,
+    "robotaxi": 1
+   },
+   "nvidia": {
+    "robotaxi": 2,
+    "adas": 2
+   },
+   "horizon": {
+    "adas": 3
+   },
+   "momenta": {
+    "adas": 3,
+    "robotaxi": 1
+   },
+   "huawei": {
+    "adas": 3,
+    "sdv": 2
+   },
+   "wayve": {
+    "adas": 1,
+    "robotaxi": 1
+   },
+   "stradvision": {
+    "adas": 2
+   }
+  }
+ },
+ "tech_roadmap": {
+  "cols": [
+   "현재 (2026)",
+   "2027~2028",
+   "2030"
+  ],
+  "rows": [
+   {
+    "layer": "인지 센서",
+    "cells": [
+     "다중 센서(웨이모·바이두) vs 카메라 전용(테슬라·샤오펑)",
+     "라이다 단가 하락(약 $200)·4D 레이더 확산",
+     "진영별 표준 구성 고착"
+    ],
+    "for_parts": "고객 진영에 따라 필요한 부품이 반대 — 카메라 모듈과 라이다·레이더를 나눠 영업"
+   },
+   {
+    "layer": "컴퓨트(SoC)",
+    "cells": [
+     "NVIDIA Thor·모빌아이 EyeQ6·호라이즌 J6",
+     "자체 칩 확대(테슬라 AI5·샤오펑)",
+     "중앙 컴퓨터 1개로 통합"
+    ],
+    "for_parts": "칩 자체보다 보드·메모리·냉각·전원 주변 기회"
+   },
+   {
+    "layer": "주행 모델",
+    "cells": [
+     "E2E·VLA 모델(FSD v15·VLA 2.0·HSD)",
+     "지도 없는 도시 확장",
+     "데이터 플라이휠 보유 업체 우위"
+    ],
+    "for_parts": "부품사 직접 기회는 작다. 데이터 수집 플릿·라벨링 협력"
+   },
+   {
+    "layer": "차량 구조(E/E)",
+    "cells": [
+     "도메인 → 존 구조 전환 시작",
+     "중앙 컴퓨터 + 존 제어기 표준화",
+     "OTA 로 기능 판매"
+    ],
+    "for_parts": "제어기 수가 줄어드는 대신 존 제어기·고속 통신·전원 분배 수요"
+   },
+   {
+    "layer": "구동(바이와이어)",
+    "cells": [
+     "전자식 제동·조향 양산",
+     "L4 용 이중화 표준",
+     "기계식 연결 없는 스티어 바이 와이어"
+    ],
+    "for_parts": "국내(모비스·HL만도) 강점 영역 — 이중화 인증 선점"
+   },
+   {
+    "layer": "규제·안전",
+    "cells": [
+     "미국 NHTSA 상용 면제, 중국 L3 승인·GB 44721",
+     "미국 자율주행 FMVSS 첫 기준",
+     "국가별 L4 상용 허가 체계"
+    ],
+    "for_parts": "인증된 안전 등급 부품 수요가 생기는 시점"
+   }
+  ]
+ },
+ "signposts": [
+  {
+   "id": "waymo_1m",
+   "trigger": "웨이모 주 100만 건 달성",
+   "means": "로보택시 수요·운영 모델 검증, 차량 증산",
+   "action": "차량 조립(Magna)·개조 공급망 진입 검토",
+   "status": "progress",
+   "ids": [
+    "waymo"
+   ]
+  },
+  {
+   "id": "tesla_owner",
+   "trigger": "테슬라 고객 차량의 로보택시 참여(2027 2분기 목표)",
+   "means": "카메라 전용 방식의 대규모 확산",
+   "action": "카메라 모듈·하네스 수요 확대 대비",
+   "status": "watch",
+   "ids": [
+    "tesla"
+   ]
+  },
+  {
+   "id": "us_fmvss",
+   "trigger": "미국 자율주행 FMVSS 확정 또는 연방 자율주행 법 통과",
+   "means": "운전대 없는 전용 차량 대량 생산 가능",
+   "action": "전용 차량(죽스형) 부품 영업 확대",
+   "status": "watch",
+   "ids": [
+    "zoox"
+   ]
+  },
+  {
+   "id": "cn_l3",
+   "trigger": "중국 L3 2차 승인 업체 발표",
+   "means": "중국 완성차 L3 대중화",
+   "action": "중국 공급망 단가를 원가 기준점으로 갱신",
+   "status": "progress",
+   "ids": [
+    "xpeng",
+    "huawei"
+   ]
+  },
+  {
+   "id": "hmg_l2p",
+   "trigger": "현대차그룹 L2+ (NVIDIA) 부품 RFQ",
+   "means": "국내 SDV·자율주행 부품 조달 시작",
+   "action": "제어기·센서·바이와이어 RFQ 대응",
+   "status": "watch",
+   "ids": [
+    "hyundai"
+   ]
+  },
+  {
+   "id": "uber_nv",
+   "trigger": "NVIDIA 풀스택 로보택시 Uber 출시(2027 상반기 LA·SF)",
+   "means": "완성차 누구나 L4 차량을 만들 수 있는 구조",
+   "action": "Hyperion 채택 완성차(BYD 제외 해외 OEM)의 부품 조달 추적",
+   "status": "watch",
+   "ids": [
+    "nvidia"
+   ]
+  },
+  {
+   "id": "kr_l4",
+   "trigger": "한국 무인 자율차 성능인증제·이동로봇 특별법 시행",
+   "means": "국내 무인 운행·판매 길이 열림",
+   "action": "실증도시(2027 약 3,000대) 차량 공급 참여",
+   "status": "watch",
+   "ids": []
+  }
+ ],
+ "options": [
+  {
+   "id": "supply",
+   "name": "공급 계약",
+   "capex": "낮음 (5~30억 원: 샘플·인증)",
+   "payback": "1~3년",
+   "risk": "낮음~중간",
+   "control": "낮음",
+   "fit": "검증된 전장 부품이 있고 고객 인증만 필요할 때",
+   "example": "카메라 모듈·레이더의 로보택시 차량 공급",
+   "default": {
+    "capex": 20,
+    "margin": 10
+   }
+  },
+  {
+   "id": "jda",
+   "name": "공동 개발(JDA)",
+   "capex": "중간 (30~100억 원)",
+   "payback": "2~4년",
+   "risk": "중간",
+   "control": "중간",
+   "fit": "고객 사양에 맞춘 모듈(이중화 제동·존 제어기)을 함께 설계할 때",
+   "example": "LG이노텍–Aeva 라이다, 스트라드비젼–르네사스",
+   "default": {
+    "capex": 60,
+    "margin": 14
+   }
+  },
+  {
+   "id": "equity",
+   "name": "소수 지분 투자",
+   "capex": "중간~높음 (수십~수백억 원)",
+   "payback": "4~7년",
+   "risk": "높음",
+   "control": "낮음",
+   "fit": "정보·우선 공급권을 사고 싶을 때",
+   "example": "완성차들의 웨이브 투자(닛산·메르세데스·스텔란티스)",
+   "default": {
+    "capex": 150,
+    "margin": 0
+   }
+  },
+  {
+   "id": "jv",
+   "name": "JV·M&A",
+   "capex": "높음 (수백억 원 이상)",
+   "payback": "5년+",
+   "risk": "높음",
+   "control": "높음",
+   "fit": "라이다·4D 레이더 등 기술 공백을 빠르게 메울 때",
+   "example": "현대차그룹–모셔널",
+   "default": {
+    "capex": 400,
+    "margin": 16
+   }
+  },
+  {
+   "id": "inhouse",
+   "name": "자체 모듈 개발",
+   "capex": "중간~높음 (50~300억 원)",
+   "payback": "3~6년",
+   "risk": "중간~높음",
+   "control": "높음",
+   "fit": "센서+제어기를 묶은 모듈 사업으로 확장할 때",
+   "example": "현대모비스 주행·주차 통합 제어기",
+   "default": {
+    "capex": 150,
+    "margin": 16
+   }
+  }
+ ]
+}
