@@ -1,7 +1,7 @@
 # SDV 레이더 · SDV Radar
 
 자율주행·SDV(소프트웨어 중심 자동차) **20개사의 로보택시 운행 규모·자금·칩·부품 기회**를 **한국 자동차 부품사 경영진**과 **투자** 관점에서 정리한 대시보드입니다. [로봇 레이더](https://github.com/dkwo284-max/Robotics_Radar)와 같은 구조(큐레이션 JSON → 빌드 → 정적 페이지 + 매일 자동 수집)를 자율주행에 맞게 바꿨습니다.
-https://dkwo284-max.github.io/SDV_Radar/ (저장소·Pages 설정 후)
+https://dkwo284-max.github.io/SDV-Radar/ (저장소·Pages 설정 후)
 
 | 화면 | 내용 |
 |---|---|

@@ -1,6 +1,6 @@
 {
  "_about": "Phase 2 자동 수집 설정. news 는 기업별 Google 뉴스 검색어(lang: en 또는 ko), tickers 는 Yahoo Finance 심볼.",
- "app_url": "https://dkwo284-max.github.io/SDV_Radar/",
+ "app_url": "https://dkwo284-max.github.io/SDV-Radar/",
  "news": {
   "lookback_days": 7,
   "keep_days": 120,
