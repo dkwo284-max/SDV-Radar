@@ -1501,3 +1501,10 @@ window.I18N_DICT = Object.assign(window.I18N_DICT || {}, {
 });
 window.I18N_EXACT = Object.assign(window.I18N_EXACT || {}, {"시범": 1, "확정": 1, "잠정": 1, "낮음": 1, "중간": 1, "높음": 1});
 window.I18N_DICT = Object.assign(window.I18N_DICT || {}, {"해야 할 행동과": "Actions and", "지원 체크하면 위 예상 점수가 바뀝니다": "support — checking them updates the projected score above", "Uber 런던 시범": "Uber London pilot", "Amap 로보택시 시범 운행": "Amap robotaxi pilot"});
+window.I18N_DICT = Object.assign(window.I18N_DICT || {}, {
+"지남": "Past",
+"분기·반기·연 단위 시점": "Quarter / half / year timing",
+"지남 = 시점이 지났는데 아직 계획": "Past = date passed, still planned",
+"목록으로 보기": "Show as list",
+"시점 지남(확인 필요)": "date passed (check)"
+});
